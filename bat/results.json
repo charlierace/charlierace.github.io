@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-18 03:11 UTC",
-  "last_run_iso": "2026-12-18T03:11:58.745140+00:00",
+  "last_run": "2026-12-18 11:52 UTC",
+  "last_run_iso": "2026-12-18T11:52:52.403015+00:00",
   "window_hours": 336,
   "error": null,
   "listings": [
@@ -9,7 +9,7 @@
       "year": "2009",
       "make": "Spyker",
       "model": "C8 Laviolette LM85 Coupe",
-      "current_bid": "326,000",
+      "current_bid": "400,226",
       "ends": "2026-12-18T18:00:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2009-spyker-c8-laviolette-lm85/"
@@ -39,7 +39,7 @@
       "year": "2012",
       "make": "Mercedes-Benz",
       "model": "SLS AMG",
-      "current_bid": "375,000",
+      "current_bid": "376,000",
       "ends": "2026-12-18T18:12:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2012-mercedes-benz-sls-amg-85/"
@@ -59,7 +59,7 @@
       "year": "2018",
       "make": "Porsche",
       "model": "911 GT2 RS Weissach",
-      "current_bid": "526,000",
+      "current_bid": "527,000",
       "ends": "2026-12-18T18:18:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/2018-porsche-911-gt2-rs-113/"
@@ -69,7 +69,7 @@
       "year": "2005",
       "make": "Ford",
       "model": "GT",
-      "current_bid": "825,000",
+      "current_bid": "826,000",
       "ends": "2026-12-18T18:20:00+00:00",
       "title_place": "Arkansas",
       "url": "https://bringatrailer.com/listing/2005-ford-gt-258/"
@@ -79,7 +79,7 @@
       "year": "2007",
       "make": "Porsche",
       "model": "911 GT3 RS",
-      "current_bid": "299,971",
+      "current_bid": "306,469",
       "ends": "2026-12-18T18:25:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2007-porsche-911-gt3-rs-39/"
@@ -89,7 +89,7 @@
       "year": "1975",
       "make": "Land Rover",
       "model": "Santana 1300 Forward Control Diesel",
-      "current_bid": "326,000",
+      "current_bid": "388,888",
       "ends": "2026-12-18T18:25:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1975-land-rover-santana-1300-forward-control/"
@@ -149,7 +149,7 @@
       "year": "1963",
       "make": "Silver",
       "model": "Streak Sabre Travel Trailer",
-      "current_bid": "3,500",
+      "current_bid": "4,000",
       "ends": "2026-12-18T18:32:00+00:00",
       "title_place": "Oklahoma",
       "url": "https://bringatrailer.com/listing/1963-silver-streak-sabre-trailer/"
@@ -169,7 +169,7 @@
       "year": "2024",
       "make": "BMW",
       "model": "X5 M Competition",
-      "current_bid": "63,500",
+      "current_bid": "65,000",
       "ends": "2026-12-18T18:35:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2024-bmw-x5-m-competition-2/"
@@ -179,7 +179,7 @@
       "year": "2001",
       "make": "Chevrolet",
       "model": "Silverado 1500 LT Z71 4\u00d74",
-      "current_bid": "14,000",
+      "current_bid": "14,500",
       "ends": "2026-12-18T18:36:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2001-chevrolet-silverado-1500-32/"
@@ -229,7 +229,7 @@
       "year": "2015",
       "make": "Porsche",
       "model": "Macan Turbo",
-      "current_bid": "14,500",
+      "current_bid": "15,750",
       "ends": "2026-12-18T18:39:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/2015-porsche-macan-turbo-34/"
@@ -299,7 +299,7 @@
       "year": "1978",
       "make": "Cadillac",
       "model": "Coupe DeVille",
-      "current_bid": "3,700",
+      "current_bid": "3,800",
       "ends": "2026-12-18T18:46:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/1978-cadillac-coupe-deville-7/"
@@ -309,7 +309,7 @@
       "year": "2010",
       "make": "Land Rover",
       "model": "Range Rover Sport Supercharged",
-      "current_bid": "4,644",
+      "current_bid": "4,800",
       "ends": "2026-12-18T18:47:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/2010-land-rover-range-rover-sport-49/"
@@ -329,7 +329,7 @@
       "year": "2020",
       "make": "Dodge",
       "model": "Challenger SRT Hellcat Redeye Widebody",
-      "current_bid": "58,250",
+      "current_bid": "58,750",
       "ends": "2026-12-18T18:49:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/2020-dodge-challenger-srt-hellcat-redeye-widebody-16/"
@@ -349,7 +349,7 @@
       "year": "1968",
       "make": "Chevrolet",
       "model": "Corvette Convertible 427 4-Speed",
-      "current_bid": "15,500",
+      "current_bid": "15,750",
       "ends": "2026-12-18T18:52:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/1968-chevrolet-corvette-convertible-119/"
@@ -359,7 +359,7 @@
       "year": "1995",
       "make": "Ferrari",
       "model": "456 GT 6-Speed",
-      "current_bid": "71,000",
+      "current_bid": "71,500",
       "ends": "2026-12-18T18:53:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1995-ferrari-456-gt-49/"
@@ -369,7 +369,7 @@
       "year": "1992",
       "make": "Chevrolet",
       "model": "K3500 Silverado 7.4L 4\u00d74 Dually",
-      "current_bid": "8,000",
+      "current_bid": "9,500",
       "ends": "2026-12-18T18:54:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/1992-chevrolet-k3500-pickup-3/"
@@ -389,7 +389,7 @@
       "year": "1961",
       "make": "BSA",
       "model": "C15T Star Trials",
-      "current_bid": "2,200",
+      "current_bid": "2,300",
       "ends": "2026-12-18T18:56:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1961-bsa-c15t-star-trials-2/"
@@ -429,7 +429,7 @@
       "year": "2003",
       "make": "Chevrolet",
       "model": "Tahoe LS 4\u00d74",
-      "current_bid": "6,500",
+      "current_bid": "6,800",
       "ends": "2026-12-18T19:00:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/2003-chevrolet-tahoe-28/"
@@ -439,7 +439,7 @@
       "year": "2022",
       "make": "MV",
       "model": "Agusta F3 RC",
-      "current_bid": "326,000",
+      "current_bid": "388,888",
       "ends": "2026-12-18T19:00:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/2024-mv-agusta-f3-reparto-corse/"
@@ -449,7 +449,7 @@
       "year": "1985",
       "make": "Porsche",
       "model": "911 Carrera Coupe",
-      "current_bid": "155,000",
+      "current_bid": "170,000",
       "ends": "2026-12-18T19:00:00+00:00",
       "title_place": "New Hampshire",
       "url": "https://bringatrailer.com/listing/1985-porsche-911-carrera-coupe-77/"
@@ -459,7 +459,7 @@
       "year": "1966",
       "make": "Ford",
       "model": "Cortina Deluxe Mk1 Estate 5-Speed",
-      "current_bid": "70,500",
+      "current_bid": "376,000",
       "ends": "2026-12-18T19:00:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1966-ford-cortina-mk1/"
@@ -469,7 +469,7 @@
       "year": "1967",
       "make": "Porsche",
       "model": "912 Coupe 5-Speed",
-      "current_bid": "105,000",
+      "current_bid": "106,000",
       "ends": "2026-12-18T19:00:00+00:00",
       "title_place": "Oregon",
       "url": "https://bringatrailer.com/listing/1967-porsche-912-coupe-104/"
@@ -479,7 +479,7 @@
       "year": "2023",
       "make": "Ford",
       "model": "Bronco Outer Banks V6 2-Door",
-      "current_bid": "40,000",
+      "current_bid": "42,777",
       "ends": "2026-12-18T19:01:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/2023-ford-bronco-4-door-133/"
@@ -499,7 +499,7 @@
       "year": "2009",
       "make": "Toyota",
       "model": "Corolla XRS",
-      "current_bid": "6,500",
+      "current_bid": "7,800",
       "ends": "2026-12-18T19:04:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2009-toyota-corolla-3/"
@@ -509,7 +509,7 @@
       "year": "2014",
       "make": "Chevrolet",
       "model": "Express 3500 6-Passenger Bus w/Wheelchair Lift",
-      "current_bid": "1,950",
+      "current_bid": "2,777",
       "ends": "2026-12-18T19:05:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/2014-chevrolet-express-13/"
@@ -529,7 +529,7 @@
       "year": "1951",
       "make": "Chevrolet",
       "model": "Styleline Deluxe Two-Door Sedan",
-      "current_bid": "7,450",
+      "current_bid": "7,550",
       "ends": "2026-12-18T19:07:00+00:00",
       "title_place": "Mississippi",
       "url": "https://bringatrailer.com/listing/1951-chevrolet-deluxe-9/"
@@ -619,7 +619,7 @@
       "year": "2024",
       "make": "Land Rover",
       "model": "Range Rover Sport SV Edition One Miami",
-      "current_bid": "65,000",
+      "current_bid": "65,500",
       "ends": "2026-12-18T19:15:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2024-land-rover-range-rover-sport-5/"
@@ -629,7 +629,7 @@
       "year": "2021",
       "make": "Porsche",
       "model": "911 Carrera Coupe",
-      "current_bid": "55,911",
+      "current_bid": "58,277",
       "ends": "2026-12-18T19:16:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/2021-porsche-911-carrera-coupe-28/"
@@ -669,7 +669,7 @@
       "year": "2018",
       "make": "Porsche",
       "model": "Panamera Turbo S E-Hybrid",
-      "current_bid": "20,500",
+      "current_bid": "23,000",
       "ends": "2026-12-18T19:22:00+00:00",
       "title_place": "Kansas",
       "url": "https://bringatrailer.com/listing/2018-porsche-panamera-turbo-s-e-hybrid-13/"
@@ -789,7 +789,7 @@
       "year": "2012",
       "make": "Mercedes-Benz",
       "model": "SLS AMG Roadster",
-      "current_bid": "72,000",
+      "current_bid": "77,000",
       "ends": "2026-12-18T19:34:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2012-mercedes-benz-sls-amg-roadster-71/"
@@ -799,7 +799,7 @@
       "year": "2004",
       "make": "Porsche",
       "model": "911 Carrera 4S Coupe 6-Speed",
-      "current_bid": "34,694",
+      "current_bid": "35,555",
       "ends": "2026-12-18T19:35:00+00:00",
       "title_place": "Connecticut",
       "url": "https://bringatrailer.com/listing/2004-porsche-911-carrera-4s-coupe-53/"
@@ -809,7 +809,7 @@
       "year": "2007",
       "make": "Porsche",
       "model": "911 Turbo Coupe 6-Speed",
-      "current_bid": "95,500",
+      "current_bid": "97,777",
       "ends": "2026-12-18T19:36:00+00:00",
       "title_place": "Illinois",
       "url": "https://bringatrailer.com/listing/2007-porsche-911-turbo-coupe-236-2/"
@@ -869,7 +869,7 @@
       "year": "1987",
       "make": "Mercedes-Benz",
       "model": "560SL",
-      "current_bid": "9,500",
+      "current_bid": "9,900",
       "ends": "2026-12-18T19:43:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sl-584-2/"
@@ -889,7 +889,7 @@
       "year": "1991",
       "make": "Toyota",
       "model": "Supra Turbo 5-Speed",
-      "current_bid": "11,500",
+      "current_bid": "12,000",
       "ends": "2026-12-18T19:45:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/1991-toyota-supra-60/"
@@ -949,7 +949,7 @@
       "year": "1991",
       "make": "Honda",
       "model": "Prelude Si 5-Speed",
-      "current_bid": "6,500",
+      "current_bid": "7,500",
       "ends": "2026-12-18T19:52:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1991-honda-prelude-si-13/"
@@ -959,7 +959,7 @@
       "year": "1998",
       "make": "Subaru",
       "model": "Forester S",
-      "current_bid": "4,000",
+      "current_bid": "4,500",
       "ends": "2026-12-18T19:53:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1998-subaru-forester/"
@@ -1019,7 +1019,7 @@
       "year": "2010",
       "make": "Porsche",
       "model": "911 Carrera 4S Cabriolet 6-Speed",
-      "current_bid": "40,000",
+      "current_bid": "46,000",
       "ends": "2026-12-18T19:59:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2010-porsche-911-carrera-4s-cabriolet-17/"
@@ -1159,7 +1159,7 @@
       "year": "2001",
       "make": "RUF",
       "model": "3400 S Track Car",
-      "current_bid": "7,600",
+      "current_bid": "7,700",
       "ends": "2026-12-18T20:14:00+00:00",
       "title_place": "Vermont",
       "url": "https://bringatrailer.com/listing/2001-ruf-3400s-2/"
@@ -1179,7 +1179,7 @@
       "year": "2019",
       "make": "BMW",
       "model": "M5",
-      "current_bid": "26,000",
+      "current_bid": "27,000",
       "ends": "2026-12-18T20:16:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/2019-bmw-m5-46/"
@@ -1189,7 +1189,7 @@
       "year": "1978",
       "make": "Ford",
       "model": "Bronco Custom",
-      "current_bid": "6,000",
+      "current_bid": "6,655",
       "ends": "2026-12-18T20:17:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1978-ford-bronco-183/"
@@ -1199,7 +1199,7 @@
       "year": "1997",
       "make": "Land Rover",
       "model": "Defender 90 NAS Limited Edition",
-      "current_bid": "27,500",
+      "current_bid": "40,000",
       "ends": "2026-12-18T20:18:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1997-land-rover-defender-90-nas-204/"
@@ -1209,7 +1209,7 @@
       "year": "2016",
       "make": "Ford",
       "model": "Mustang Shelby GT350",
-      "current_bid": "31,000",
+      "current_bid": "35,000",
       "ends": "2026-12-18T20:19:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/2016-ford-mustang-shelby-gt350-92/"
@@ -1219,7 +1219,7 @@
       "year": "2007",
       "make": "Porsche",
       "model": "911 Carrera Cabriolet",
-      "current_bid": "18,911",
+      "current_bid": "19,999",
       "ends": "2026-12-18T20:20:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/2007-porsche-911-carrera-cabriolet-19/"
@@ -1259,7 +1259,7 @@
       "year": "2004",
       "make": "Toyota",
       "model": "Camry LE",
-      "current_bid": "3,000",
+      "current_bid": "3,600",
       "ends": "2026-12-18T20:25:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2004-toyota-camry-6/"
@@ -1269,7 +1269,7 @@
       "year": "2005",
       "make": "Harley-Davidson",
       "model": "15th Anniversary Fat Boy",
-      "current_bid": "4,600",
+      "current_bid": "4,800",
       "ends": "2026-12-18T20:26:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2005-harley-davidson-15th-anniversary-fat-boy/"
@@ -1289,7 +1289,7 @@
       "year": "2002",
       "make": "Ford",
       "model": "Excursion Limited Power Stroke 4&#215;4",
-      "current_bid": "30,250",
+      "current_bid": "33,000",
       "ends": "2026-12-18T20:28:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2002-ford-excursion-140/"
@@ -1299,7 +1299,7 @@
       "year": "1999",
       "make": "Ford",
       "model": "F-250 Super Duty Lariat SuperCab V10 4\u00d74",
-      "current_bid": "12,750",
+      "current_bid": "14,000",
       "ends": "2026-12-18T20:29:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1999-ford-f-250-82/"
@@ -1319,7 +1319,7 @@
       "year": "1976",
       "make": "Porsche",
       "model": "911S Targa 5-Speed",
-      "current_bid": "15,250",
+      "current_bid": "22,000",
       "ends": "2026-12-18T20:31:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/1976-porsche-911s-targa-24/"
@@ -1389,7 +1389,7 @@
       "year": "2000",
       "make": "Porsche",
       "model": "911 Carrera Coupe 6-Speed",
-      "current_bid": "25,000",
+      "current_bid": "27,500",
       "ends": "2026-12-18T20:38:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2000-porsche-911-carrera-coupe-81/"
@@ -1429,7 +1429,7 @@
       "year": "1930",
       "make": "Ford",
       "model": "Model A Roadster Pickup",
-      "current_bid": "17,250",
+      "current_bid": "17,500",
       "ends": "2026-12-18T20:43:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/1930-ford-model-a-372/"
@@ -1449,7 +1449,7 @@
       "year": "1991",
       "make": "Mercedes-Benz",
       "model": "420SEL",
-      "current_bid": "3,750",
+      "current_bid": "4,000",
       "ends": "2026-12-18T20:45:00+00:00",
       "title_place": "Maryland",
       "url": "https://bringatrailer.com/listing/1991-mercedes-benz-420sel-74/"
@@ -1499,7 +1499,7 @@
       "year": "2011",
       "make": "Porsche",
       "model": "911 Targa 4S",
-      "current_bid": "62,500",
+      "current_bid": "63,333",
       "ends": "2026-12-18T20:51:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2011-porsche-911-targa-4s-5/"
@@ -1679,7 +1679,7 @@
       "year": "2014",
       "make": "Porsche",
       "model": "Cayenne Turbo S",
-      "current_bid": "3,215",
+      "current_bid": "3,500",
       "ends": "2026-12-18T21:10:00+00:00",
       "title_place": "Massachusetts",
       "url": "https://bringatrailer.com/listing/2014-porsche-cayenne-turbo-s-86/"
@@ -1699,7 +1699,7 @@
       "year": "2000",
       "make": "Dodge",
       "model": "Viper RT/10",
-      "current_bid": "21,000",
+      "current_bid": "26,000",
       "ends": "2026-12-18T21:13:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2000-dodge-viper-rt-10-35/"
@@ -1729,7 +1729,7 @@
       "year": "2003",
       "make": "Jaguar",
       "model": "S-Type R 4.2",
-      "current_bid": "8,200",
+      "current_bid": "8,300",
       "ends": "2026-12-18T21:16:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/2003-jaguar-s-type-r-21/"
@@ -1819,7 +1819,7 @@
       "year": "2004",
       "make": "Porsche",
       "model": "911 GT3",
-      "current_bid": "70,500",
+      "current_bid": "400,226",
       "ends": "2026-12-19T18:17:00+00:00",
       "title_place": "Kentucky",
       "url": "https://bringatrailer.com/listing/2004-porsche-911-gt3-138/"
@@ -1829,7 +1829,7 @@
       "year": "2021",
       "make": "Ford",
       "model": "Bronco Outer Banks 4-Door",
-      "current_bid": "7,631",
+      "current_bid": "8,500",
       "ends": "2026-12-19T18:18:00+00:00",
       "title_place": "New Mexico",
       "url": "https://bringatrailer.com/listing/2021-ford-bronco-4-door-197/"
@@ -1859,7 +1859,7 @@
       "year": "2017",
       "make": "Porsche",
       "model": "Macan S",
-      "current_bid": "9,000",
+      "current_bid": "9,500",
       "ends": "2026-12-19T18:21:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2017-porsche-macan-s-26/"
@@ -1989,7 +1989,7 @@
       "year": "1997",
       "make": "BMW",
       "model": "840Ci",
-      "current_bid": "6,000",
+      "current_bid": "7,800",
       "ends": "2026-12-19T18:37:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1997-bmw-840ci-77/"
@@ -2029,7 +2029,7 @@
       "year": "1972",
       "make": "Ford",
       "model": "Bronco 302 5-Speed",
-      "current_bid": "13,000",
+      "current_bid": "13,500",
       "ends": "2026-12-19T18:41:00+00:00",
       "title_place": "Kansas",
       "url": "https://bringatrailer.com/listing/1972-ford-bronco-283-2/"
@@ -2039,7 +2039,7 @@
       "year": "2001",
       "make": "Land Rover",
       "model": "Discovery II SE7",
-      "current_bid": "2,001",
+      "current_bid": "2,800",
       "ends": "2026-12-19T18:42:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2001-land-rover-discovery-ii-40/"
@@ -2049,7 +2049,7 @@
       "year": "2015",
       "make": "Porsche",
       "model": "911 Carrera Cabriolet",
-      "current_bid": "40,250",
+      "current_bid": "41,111",
       "ends": "2026-12-19T18:43:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2015-porsche-911-carrera-cabriolet-7/"
@@ -2079,7 +2079,7 @@
       "year": "2005",
       "make": "Porsche",
       "model": "911 Carrera Coupe 6-Speed",
-      "current_bid": "18,500",
+      "current_bid": "18,888",
       "ends": "2026-12-19T18:47:00+00:00",
       "title_place": "Illinois",
       "url": "https://bringatrailer.com/listing/2005-porsche-911-carrera-coupe-59/"
@@ -2139,7 +2139,7 @@
       "year": "2012",
       "make": "Porsche",
       "model": "Cayenne Turbo",
-      "current_bid": "6,000",
+      "current_bid": "8,000",
       "ends": "2026-12-19T18:53:00+00:00",
       "title_place": "Connecticut",
       "url": "https://bringatrailer.com/listing/2012-porsche-cayenne-turbo-42/"
@@ -2239,7 +2239,7 @@
       "year": "1985",
       "make": "Mercedes-Benz",
       "model": "300TD Turbo",
-      "current_bid": "3,700",
+      "current_bid": "4,000",
       "ends": "2026-12-19T19:03:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1985-mercedes-benz-300td-turbo-96/"
@@ -2299,7 +2299,7 @@
       "year": "2003",
       "make": "Ford",
       "model": "Excursion Limited Power Stroke 4\u00d74",
-      "current_bid": "39,000",
+      "current_bid": "40,000",
       "ends": "2026-12-19T19:10:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2003-ford-excursion-151/"
@@ -2339,7 +2339,7 @@
       "year": "1994",
       "make": "Land Rover",
       "model": "Defender 90 NAS 5-Speed",
-      "current_bid": "11,000",
+      "current_bid": "12,000",
       "ends": "2026-12-19T19:14:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/1994-land-rover-defender-90-nas-131/"
@@ -2409,7 +2409,7 @@
       "year": "2008",
       "make": "Ducati",
       "model": "1098S",
-      "current_bid": "6,700",
+      "current_bid": "6,800",
       "ends": "2026-12-19T19:23:00+00:00",
       "title_place": "Arkansas",
       "url": "https://bringatrailer.com/listing/2008-ducati-1098s-13/"
@@ -2539,7 +2539,7 @@
       "year": "1971",
       "make": "Chevrolet",
       "model": "Chevelle SS 454 LS5 Sport Coupe",
-      "current_bid": "47,000",
+      "current_bid": "47,250",
       "ends": "2026-12-19T19:39:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1971-chevrolet-chevelle-ss-454-18/"
@@ -2649,7 +2649,7 @@
       "year": "1991",
       "make": "Rolls-Royce",
       "model": "Silver Spur II",
-      "current_bid": "3,000",
+      "current_bid": "3,500",
       "ends": "2026-12-19T19:50:00+00:00",
       "title_place": "Nevada",
       "url": "https://bringatrailer.com/listing/1991-rolls-royce-silver-spur-ii-4/"
@@ -2679,7 +2679,7 @@
       "year": "2017",
       "make": "Volvo",
       "model": "V60 T6 Polestar",
-      "current_bid": "30,000",
+      "current_bid": "35,000",
       "ends": "2026-12-19T19:53:00+00:00",
       "title_place": "North Carolina",
       "url": "https://bringatrailer.com/listing/2017-volvo-v60-polestar-8/"
@@ -2699,7 +2699,7 @@
       "year": "1967",
       "make": "Chevrolet",
       "model": "Chevelle Malibu Sport Coupe",
-      "current_bid": "16,750",
+      "current_bid": "22,000",
       "ends": "2026-12-20T18:00:00+00:00",
       "title_place": "South Dakota",
       "url": "https://bringatrailer.com/listing/1967-chevrolet-chevelle-malibu-121/"
@@ -2719,7 +2719,7 @@
       "year": "2002",
       "make": "Toyota Land",
       "model": "Cruiser UZJ100",
-      "current_bid": "3,000",
+      "current_bid": "3,100",
       "ends": "2026-12-20T18:02:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2002-toyota-land-cruiser-72/"
@@ -2869,7 +2869,7 @@
       "year": "1974",
       "make": "Ducati",
       "model": "350 Mark 3",
-      "current_bid": "750",
+      "current_bid": "900",
       "ends": "2026-12-20T18:19:00+00:00",
       "title_place": "Kansas",
       "url": "https://bringatrailer.com/listing/1974-ducati-350/"
@@ -2889,7 +2889,7 @@
       "year": "1993",
       "make": "Land Rover",
       "model": "Defender 90 200Tdi 5-Speed",
-      "current_bid": "11,500",
+      "current_bid": "12,500",
       "ends": "2026-12-20T18:21:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/1993-land-rover-defender-90-157/"
@@ -3009,7 +3009,7 @@
       "year": "2012",
       "make": "Ford",
       "model": "Mustang Boss 302 Laguna Seca",
-      "current_bid": "31,000",
+      "current_bid": "32,000",
       "ends": "2026-12-20T18:34:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2012-ford-mustang-boss-302-laguna-seca-49/"
@@ -3069,7 +3069,7 @@
       "year": "1976",
       "make": "Alpine",
       "model": "A110 5-Speed",
-      "current_bid": "70,500",
+      "current_bid": "388,888",
       "ends": "2026-12-20T18:43:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1976-alpine-a110/"
@@ -3139,7 +3139,7 @@
       "year": "2002",
       "make": "Porsche",
       "model": "911 Turbo Coupe",
-      "current_bid": "12,996",
+      "current_bid": "19,996",
       "ends": "2026-12-20T18:50:00+00:00",
       "title_place": "South Carolina",
       "url": "https://bringatrailer.com/listing/2002-porsche-911-turbo-coupe-129/"
@@ -3189,7 +3189,7 @@
       "year": "2003",
       "make": "Ford",
       "model": "Excursion Eddie Bauer Power Stroke 4\u00d74",
-      "current_bid": "16,000",
+      "current_bid": "18,000",
       "ends": "2026-12-20T19:00:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2003-ford-excursion-149/"
@@ -3249,7 +3249,7 @@
       "year": "2012",
       "make": "Toyota",
       "model": "Tacoma TRD T/X Baja Series Access Cab 4\u00d74",
-      "current_bid": "5,600",
+      "current_bid": "6,200",
       "ends": "2026-12-20T19:07:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/2012-toyota-tacoma-40/"
@@ -3319,7 +3319,7 @@
       "year": "1975",
       "make": "Kawasaki",
       "model": "H2 Mach IV",
-      "current_bid": "5,500",
+      "current_bid": "6,500",
       "ends": "2026-12-20T19:14:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/1975-kawasaki-h2-mach-iv-4/"
@@ -3329,7 +3329,7 @@
       "year": "2012",
       "make": "Aston Martin",
       "model": "V8 Vantage 6-Speed",
-      "current_bid": "53,717",
+      "current_bid": "54,217",
       "ends": "2026-12-20T19:15:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2012-aston-martin-v8-vantage-12/"
@@ -3399,7 +3399,7 @@
       "year": "1955",
       "make": "Alfa Romeo",
       "model": "1900C Super Sprint by Touring",
-      "current_bid": "6,800",
+      "current_bid": "6,900",
       "ends": "2026-12-21T18:30:00+00:00",
       "title_place": "Missouri",
       "url": "https://bringatrailer.com/listing/1955-alfa-romeo-1900/"
@@ -3429,7 +3429,7 @@
       "year": "1987",
       "make": "Porsche",
       "model": "911 Carrera Coupe G50",
-      "current_bid": "53,000",
+      "current_bid": "53,500",
       "ends": "2026-12-21T18:38:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1987-porsche-911-16-2/"
@@ -3469,7 +3469,7 @@
       "year": "1989",
       "make": "Mercedes-Benz",
       "model": "560SL",
-      "current_bid": "35,000",
+      "current_bid": "36,000",
       "ends": "2026-12-21T18:42:00+00:00",
       "title_place": "Tennessee",
       "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sl-608/"
@@ -3489,7 +3489,7 @@
       "year": "1966",
       "make": "Ford",
       "model": "Mustang Fastback 5-Speed",
-      "current_bid": "35,000",
+      "current_bid": "35,555",
       "ends": "2026-12-21T18:44:00+00:00",
       "title_place": "South Carolina",
       "url": "https://bringatrailer.com/listing/1966-ford-mustang-1108/"
@@ -3529,7 +3529,7 @@
       "year": "1969",
       "make": "Chevrolet",
       "model": "Camaro SS 396 Convertible NASCAR Pace Car",
-      "current_bid": "41,969",
+      "current_bid": "42,750",
       "ends": "2026-12-21T18:50:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-ss-121/"
@@ -3669,7 +3669,7 @@
       "year": "1973",
       "make": "Triumph",
       "model": "TR6",
-      "current_bid": "2,800",
+      "current_bid": "3,000",
       "ends": "2026-12-21T19:06:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1973-triumph-tr6-198/"
@@ -3729,7 +3729,7 @@
       "year": "2008",
       "make": "Lexus",
       "model": "LS460",
-      "current_bid": "5,500",
+      "current_bid": "5,600",
       "ends": "2026-12-21T19:12:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/2008-lexus-ls460-22/"
@@ -3739,7 +3739,7 @@
       "year": "2004",
       "make": "Mercedes-Benz",
       "model": "SL500",
-      "current_bid": "3,000",
+      "current_bid": "3,500",
       "ends": "2026-12-21T19:13:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/2004-mercedes-benz-sl500-209/"
@@ -3809,7 +3809,7 @@
       "year": "2014",
       "make": "Porsche",
       "model": "Panamera Turbo Executive",
-      "current_bid": "3,456",
+      "current_bid": "3,700",
       "ends": "2026-12-21T19:20:00+00:00",
       "title_place": "Indiana",
       "url": "https://bringatrailer.com/listing/2014-porsche-panamera-turbo-executive-7/"
@@ -3829,7 +3829,7 @@
       "year": "1929",
       "make": "Ford",
       "model": "Model A Roadster",
-      "current_bid": "8,000",
+      "current_bid": "8,500",
       "ends": "2026-12-21T19:23:00+00:00",
       "title_place": "Maryland",
       "url": "https://bringatrailer.com/listing/1929-ford-model-a-344/"
@@ -3899,7 +3899,7 @@
       "year": "1967",
       "make": "Ford",
       "model": "Mustang Convertible 5-Speed",
-      "current_bid": "48,967",
+      "current_bid": "50,767",
       "ends": "2026-12-21T19:30:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1967-ford-mustang-554/"
@@ -3909,7 +3909,7 @@
       "year": "2006",
       "make": "Mercedes-Benz",
       "model": "SL500",
-      "current_bid": "12,500",
+      "current_bid": "13,000",
       "ends": "2026-12-21T19:31:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2006-mercedes-benz-sl500-135/"
@@ -3949,7 +3949,7 @@
       "year": "2013",
       "make": "Ferrari",
       "model": "458 Italia",
-      "current_bid": "100,458",
+      "current_bid": "125,458",
       "ends": "2026-12-21T19:35:00+00:00",
       "title_place": "Indiana",
       "url": "https://bringatrailer.com/listing/2013-ferrari-458-italia-43/"
@@ -3969,7 +3969,7 @@
       "year": "1974",
       "make": "Alfa Romeo",
       "model": "GTV 2000",
-      "current_bid": "22,244",
+      "current_bid": "24,000",
       "ends": "2026-12-21T19:37:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/1974-alfa-romeo-gtv-2000-137/"
@@ -4059,7 +4059,7 @@
       "year": "1964",
       "make": "Jaguar",
       "model": "XKE Series I 3.8 Coupe",
-      "current_bid": "28,000",
+      "current_bid": "28,338",
       "ends": "2026-12-21T19:48:00+00:00",
       "title_place": "Indiana",
       "url": "https://bringatrailer.com/listing/1964-jaguar-xke-series-1-coupe-5/"
@@ -4239,7 +4239,7 @@
       "year": "2001",
       "make": "Ferrari",
       "model": "360 Spider",
-      "current_bid": "63,360",
+      "current_bid": "64,000",
       "ends": "2026-12-21T20:06:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-125/"
@@ -4299,7 +4299,7 @@
       "year": "2010",
       "make": "Porsche",
       "model": "Cayenne GTS",
-      "current_bid": "2,500",
+      "current_bid": "3,500",
       "ends": "2026-12-21T20:12:00+00:00",
       "title_place": "Colorado",
       "url": "https://bringatrailer.com/listing/2010-porsche-cayenne-gts-54/"
@@ -4409,7 +4409,7 @@
       "year": "2011",
       "make": "BMW",
       "model": "M3 Sedan Competition Package",
-      "current_bid": "20,000",
+      "current_bid": "21,000",
       "ends": "2026-12-21T20:28:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2011-bmw-m3-sedan-71/"
@@ -4429,7 +4429,7 @@
       "year": "1982",
       "make": "Toyota",
       "model": "Pickup SR5 4&#215;4 5-Speed Project",
-      "current_bid": "1,200",
+      "current_bid": "1,500",
       "ends": "2026-12-21T20:30:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/1982-toyota-pickup-64/"
@@ -4479,7 +4479,7 @@
       "year": "2004",
       "make": "Honda",
       "model": "Rune",
-      "current_bid": "15,250",
+      "current_bid": "17,250",
       "ends": "2026-12-21T20:35:00+00:00",
       "title_place": "North Carolina",
       "url": "https://bringatrailer.com/listing/2004-honda-rune-73/"
@@ -4549,7 +4549,7 @@
       "year": "1961",
       "make": "Alfa Romeo",
       "model": "Giulietta Spider",
-      "current_bid": "5,100",
+      "current_bid": "6,500",
       "ends": "2026-12-21T20:43:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1961-alfa-romeo-giulietta-spider-17/"
@@ -4559,7 +4559,7 @@
       "year": "1959",
       "make": "GMC",
       "model": "100 Stepside Pickup 3-Speed",
-      "current_bid": "4,000",
+      "current_bid": "4,600",
       "ends": "2026-12-21T20:44:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/1959-gmc-pickup-9/"
@@ -4719,7 +4719,7 @@
       "year": "2015",
       "make": "Land Rover",
       "model": "Range Rover Autobiography LWB",
-      "current_bid": "10,000",
+      "current_bid": "12,000",
       "ends": "2026-12-21T21:08:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2015-land-rover-range-rover-81/"
@@ -4739,7 +4739,7 @@
       "year": "1973",
       "make": "Arctic",
       "model": "Cat Kitty Cat",
-      "current_bid": "2,200",
+      "current_bid": "2,300",
       "ends": "2026-12-21T21:10:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1973-arctic-cat-kitty-cat/"
@@ -4789,7 +4789,7 @@
       "year": "2010",
       "make": "Toyota",
       "model": "Tundra TRD Rock Warrior CrewMax 5.7L 4&#215;4",
-      "current_bid": "18,765",
+      "current_bid": "20,949",
       "ends": "2026-12-21T21:15:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2010-toyota-tundra-16/"
@@ -4819,7 +4819,7 @@
       "year": "2003",
       "make": "Ford",
       "model": "Mustang SVT Cobra Convertible",
-      "current_bid": "20,000",
+      "current_bid": "21,000",
       "ends": "2026-12-21T21:18:00+00:00",
       "title_place": "New Mexico",
       "url": "https://bringatrailer.com/listing/2003-ford-mustang-svt-cobra-convertible-61-2/"
@@ -4829,7 +4829,7 @@
       "year": "1992",
       "make": "Mitsubishi",
       "model": "Delica L300 Star Wagon GLX 4\u00d74",
-      "current_bid": "4,000",
+      "current_bid": "4,100",
       "ends": "2026-12-21T21:19:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/1992-mitsubishi-delica-l300-star-wagon-2/"
@@ -4919,7 +4919,7 @@
       "year": "2007",
       "make": "Vespa",
       "model": "GT60 Limited Edition",
-      "current_bid": "1,200",
+      "current_bid": "1,300",
       "ends": "2026-12-21T21:32:00+00:00",
       "title_place": "Colorado",
       "url": "https://bringatrailer.com/listing/2007-piaggio-vespa-gt60/"
@@ -4999,7 +4999,7 @@
       "year": "2024",
       "make": "Porsche",
       "model": "911 S/T",
-      "current_bid": "601,000",
+      "current_bid": "602,000",
       "ends": "2026-12-22T18:20:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/2024-porsche-911-s-t-34/"
@@ -5079,7 +5079,7 @@
       "year": "1983",
       "make": "Audi",
       "model": "Quattro 2.5L 20V 6-Speed Widebody by ABT Sportsline",
-      "current_bid": "326,000",
+      "current_bid": "388,888",
       "ends": "2026-12-22T19:00:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1983-audi-quattro-18/"
@@ -5109,7 +5109,7 @@
       "year": "1989",
       "make": "Porsche",
       "model": "928 S4",
-      "current_bid": "17,000",
+      "current_bid": "52,000",
       "ends": "2026-12-22T19:03:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/1989-porsche-928-s4-106/"
@@ -5149,7 +5149,7 @@
       "year": "1969",
       "make": "International",
       "model": "Harvester Scout 800A 4&#215;4 4-Speed",
-      "current_bid": "15,000",
+      "current_bid": "22,000",
       "ends": "2026-12-22T19:07:00+00:00",
       "title_place": "Connecticut",
       "url": "https://bringatrailer.com/listing/1969-international-harvester-scout-800a-29/"
@@ -5169,7 +5169,7 @@
       "year": "2009",
       "make": "Porsche",
       "model": "911 Turbo Cabriolet",
-      "current_bid": "101",
+      "current_bid": "202",
       "ends": "2026-12-22T19:09:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2009-porsche-911-turbo-cabriolet-85/"
@@ -5179,7 +5179,7 @@
       "year": "1931",
       "make": "BMW",
       "model": "3/15 PS DA 4 Project",
-      "current_bid": "70,500",
+      "current_bid": "388,888",
       "ends": "2026-12-22T19:10:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1930-bmw-dixie-project/"
@@ -5229,7 +5229,7 @@
       "year": "2013",
       "make": "Land Rover",
       "model": "Range Rover Sport Supercharged",
-      "current_bid": "2,013",
+      "current_bid": "2,500",
       "ends": "2026-12-22T19:15:00+00:00",
       "title_place": "Illinois",
       "url": "https://bringatrailer.com/listing/2013-land-rover-range-rover-sport-125/"
@@ -5469,7 +5469,7 @@
       "year": "2024",
       "make": "Nissan",
       "model": "GT-R Premium",
-      "current_bid": "82,535",
+      "current_bid": "83,050",
       "ends": "2026-12-22T19:52:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/2024-nissan-gt-r-29/"
@@ -5489,7 +5489,7 @@
       "year": "1986",
       "make": "Porsche",
       "model": "911 Carrera Coupe",
-      "current_bid": "26,000",
+      "current_bid": "26,750",
       "ends": "2026-12-22T19:54:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/1986-porsche-911-carrera-coupe-95/"
@@ -5559,7 +5559,7 @@
       "year": "2007",
       "make": "Porsche",
       "model": "911 Carrera Coupe 6-Speed",
-      "current_bid": "9,997",
+      "current_bid": "10,097",
       "ends": "2026-12-22T20:04:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/2007-porsche-911-carrera-coupe-47/"
@@ -5709,7 +5709,7 @@
       "year": "2024",
       "make": "Mini",
       "model": "Cooper John Cooper Works Hardtop 2-Door 1to6 Edition 6-Speed",
-      "current_bid": "5,000",
+      "current_bid": "15,000",
       "ends": "2026-12-22T20:19:00+00:00",
       "title_place": "Nevada",
       "url": "https://bringatrailer.com/listing/2024-mini-cooper-john-cooper-works-7/"
@@ -5759,7 +5759,7 @@
       "year": "1994",
       "make": "BMW",
       "model": "318i Touring Design Edition 5-Speed",
-      "current_bid": "71,000",
+      "current_bid": "376,000",
       "ends": "2026-12-22T20:24:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1994-bmw-318i-e30-2/"
@@ -5789,7 +5789,7 @@
       "year": "2024",
       "make": "Porsche",
       "model": "911 Turbo S Coupe",
-      "current_bid": "186,911",
+      "current_bid": "191,100",
       "ends": "2026-12-22T20:27:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2024-porsche-911-turbo-s-coupe-36/"
@@ -5899,7 +5899,7 @@
       "year": "1973",
       "make": "Porsche",
       "model": "911S Targa 5-Speed",
-      "current_bid": "326,000",
+      "current_bid": "376,000",
       "ends": "2026-12-22T20:43:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1973-porsche-911s-targa-32/"
@@ -5929,7 +5929,7 @@
       "year": "1986",
       "make": "Honda",
       "model": "NS400R",
-      "current_bid": "3,200",
+      "current_bid": "4,000",
       "ends": "2026-12-22T20:46:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1986-honda-ns400r-2/"
@@ -5989,7 +5989,7 @@
       "year": "1971",
       "make": "OTAS",
       "model": "Grand Prix Project w/Trailer",
-      "current_bid": "1,500",
+      "current_bid": "5,000",
       "ends": "2026-12-22T20:53:00+00:00",
       "title_place": "Tennessee",
       "url": "https://bringatrailer.com/listing/1971-otas-grand-prix-2/"
@@ -6019,7 +6019,7 @@
       "year": "2021",
       "make": "Lotus",
       "model": "Evora GT 2+2 6-Speed",
-      "current_bid": "40,000",
+      "current_bid": "45,000",
       "ends": "2026-12-22T20:55:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2021-lotus-evora-gt-18/"
@@ -6129,7 +6129,7 @@
       "year": "2023",
       "make": "BMW",
       "model": "M4 Competition xDrive Coupe",
-      "current_bid": "71,000",
+      "current_bid": "376,000",
       "ends": "2026-12-22T21:07:00+00:00",
       "title_place": "South Carolina",
       "url": "https://bringatrailer.com/listing/2023-bmw-m4-competition-3-2/"
@@ -6249,7 +6249,7 @@
       "year": "1997",
       "make": "Jeep",
       "model": "Wrangler Sahara 4.0 5-Speed",
-      "current_bid": "3,100",
+      "current_bid": "4,000",
       "ends": "2026-12-22T21:19:00+00:00",
       "title_place": "Maryland",
       "url": "https://bringatrailer.com/listing/1997-jeep-wrangler-103/"
@@ -6349,7 +6349,7 @@
       "year": "1974",
       "make": "Suzuki",
       "model": "RL-250L Exacta",
-      "current_bid": "326,000",
+      "current_bid": "376,000",
       "ends": "2026-12-22T21:30:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1974-suzuki-rl250/"
@@ -6449,7 +6449,7 @@
       "year": "1999",
       "make": "Toyota",
       "model": "4Runner SR5",
-      "current_bid": "2,500",
+      "current_bid": "3,333",
       "ends": "2026-12-22T21:46:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1999-toyota-4runner-212/"
@@ -6509,7 +6509,7 @@
       "year": "2008",
       "make": "Dodge",
       "model": "Challenger SRT8 First Edition",
-      "current_bid": "8,000",
+      "current_bid": "8,200",
       "ends": "2026-12-22T21:52:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2008-dodge-challenger-srt8-66/"
@@ -6539,7 +6539,7 @@
       "year": "2026",
       "make": "Porsche",
       "model": "911 GT3 Touring Lightweight",
-      "current_bid": "75,000",
+      "current_bid": "75,500",
       "ends": "2026-12-22T21:55:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/2026-porsche-911-gt3-touring-32/"
@@ -6569,7 +6569,7 @@
       "year": "1974",
       "make": "Chevrolet",
       "model": "Corvette Convertible 4-Speed",
-      "current_bid": "15,250",
+      "current_bid": "16,000",
       "ends": "2026-12-22T21:59:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/1974-chevrolet-corvette-convertible-33/"
@@ -6589,7 +6589,7 @@
       "year": "1931",
       "make": "Ford",
       "model": "Model A Deluxe Roadster",
-      "current_bid": "7,500",
+      "current_bid": "8,000",
       "ends": "2026-12-22T22:03:00+00:00",
       "title_place": "New Mexico",
       "url": "https://bringatrailer.com/listing/1931-ford-model-a-332/"
@@ -6609,7 +6609,7 @@
       "year": "1969",
       "make": "Chevrolet",
       "model": "Corvette Coupe L36 427/390 4-Speed",
-      "current_bid": "7,000",
+      "current_bid": "7,100",
       "ends": "2026-12-22T22:05:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1969-chevrolet-corvette-coupe-135/"
@@ -6659,7 +6659,7 @@
       "year": "2013",
       "make": "Dodge",
       "model": "Challenger R/T 6-Speed",
-      "current_bid": "7,600",
+      "current_bid": "7,765",
       "ends": "2026-12-22T22:10:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/2013-dodge-challenger-r-t-5/"
@@ -6739,7 +6739,7 @@
       "year": "2000",
       "make": "Bentley",
       "model": "Arnage Red Label",
-      "current_bid": "3,000",
+      "current_bid": "3,500",
       "ends": "2026-12-22T22:17:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2000-bentley-arnage-red-label-17/"
@@ -6769,7 +6769,7 @@
       "year": "2015",
       "make": "Jeep",
       "model": "Wrangler Unlimited Sahara",
-      "current_bid": "500",
+      "current_bid": "700",
       "ends": "2026-12-22T22:20:00+00:00",
       "title_place": "Maine",
       "url": "https://bringatrailer.com/listing/2015-jeep-wrangler-unlimited-63/"
@@ -6799,7 +6799,7 @@
       "year": "1966",
       "make": "Chevrolet",
       "model": "Corvette Convertible L72 427/425 4-Speed",
-      "current_bid": "75,500",
+      "current_bid": "80,000",
       "ends": "2026-12-22T22:23:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1966-chevrolet-corvette-convertible-368/"
@@ -6929,7 +6929,7 @@
       "year": "2008",
       "make": "Lotus",
       "model": "Exige S Club Racer",
-      "current_bid": "25,250",
+      "current_bid": "25,500",
       "ends": "2026-12-22T22:37:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2008-lotus-exige-s-4/"
@@ -7019,7 +7019,7 @@
       "year": "2014",
       "make": "Toyota",
       "model": "FJ Cruiser Trail Teams Ultimate Edition",
-      "current_bid": "26,000",
+      "current_bid": "26,500",
       "ends": "2026-12-22T22:47:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/2014-toyota-fj-cruiser-272/"
@@ -7239,7 +7239,7 @@
       "year": "1987",
       "make": "Mercedes-Benz",
       "model": "560SL",
-      "current_bid": "7,000",
+      "current_bid": "8,800",
       "ends": "2026-12-23T19:16:00+00:00",
       "title_place": "Nevada",
       "url": "https://bringatrailer.com/listing/1987-mercedes-benz-560sl-660/"
@@ -7279,7 +7279,7 @@
       "year": "1968",
       "make": "Shelby",
       "model": "Mustang GT500 Fastback 4-Speed Conversion",
-      "current_bid": "69,000",
+      "current_bid": "69,500",
       "ends": "2026-12-23T19:21:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/1968-shelby-mustang-gt500-29/"
@@ -7299,7 +7299,7 @@
       "year": "2007",
       "make": "Mercedes-Benz",
       "model": "S600",
-      "current_bid": "40,000",
+      "current_bid": "388,888",
       "ends": "2026-12-23T19:24:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/2007-mercedes-benz-s600-139/"
@@ -7459,7 +7459,7 @@
       "year": "2005",
       "make": "Jaguar",
       "model": "XK8 Coupe",
-      "current_bid": "11,000",
+      "current_bid": "15,000",
       "ends": "2026-12-23T19:48:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2005-jaguar-xk8-coupe-4-2/"
@@ -7539,7 +7539,7 @@
       "year": "2007",
       "make": "Jaguar",
       "model": "XK Convertible",
-      "current_bid": "9,000",
+      "current_bid": "10,000",
       "ends": "2026-12-23T19:56:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2007-jaguar-xk-convertible-53/"
@@ -7609,7 +7609,7 @@
       "year": "2002",
       "make": "Mercedes-Benz",
       "model": "SL500 Silver Arrow",
-      "current_bid": "6,000",
+      "current_bid": "6,767",
       "ends": "2026-12-23T20:02:00+00:00",
       "title_place": "North Carolina",
       "url": "https://bringatrailer.com/listing/2002-mercedes-benz-sl500-silver-arrow-141/"
@@ -7739,7 +7739,7 @@
       "year": "2005",
       "make": "Dodge",
       "model": "Neon SRT-4",
-      "current_bid": "10,000",
+      "current_bid": "10,250",
       "ends": "2026-12-23T20:15:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/2005-dodge-neon-14/"
@@ -7779,7 +7779,7 @@
       "year": "1985",
       "make": "Chevrolet",
       "model": "C10 Stepside",
-      "current_bid": "326,000",
+      "current_bid": "1,985",
       "ends": "2026-12-23T20:20:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/1985-chevrolet-c10-pickup-52/"
@@ -7859,7 +7859,7 @@
       "year": "2024",
       "make": "Ford",
       "model": "Bronco Raptor Code Orange",
-      "current_bid": "45,000",
+      "current_bid": "55,000",
       "ends": "2026-12-23T20:29:00+00:00",
       "title_place": "New Hampshire",
       "url": "https://bringatrailer.com/listing/2024-ford-bronco-raptor-19/"
@@ -7899,7 +7899,7 @@
       "year": "2013",
       "make": "Porsche",
       "model": "911 Carrera S Coupe",
-      "current_bid": "15,001",
+      "current_bid": "15,991",
       "ends": "2026-12-23T20:36:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/2013-porsche-911-carrera-s-coupe-41/"
@@ -8159,7 +8159,7 @@
       "year": "1968",
       "make": "Toyota Land",
       "model": "Cruiser FJ40 4-Speed",
-      "current_bid": "326,000",
+      "current_bid": "376,000",
       "ends": "2026-12-23T21:05:00+00:00",
       "title_place": "Colorado",
       "url": "https://bringatrailer.com/listing/1968-toyota-land-cruiser-fj40-99/"
@@ -8299,7 +8299,7 @@
       "year": "1974",
       "make": "AMC",
       "model": "Javelin AMX 401 4-Speed",
-      "current_bid": "9,653",
+      "current_bid": "12,000",
       "ends": "2026-12-23T21:23:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/1974-amc-javelin-amx/"
@@ -8329,7 +8329,7 @@
       "year": "1978",
       "make": "Ford",
       "model": "F-150 Custom 4&#215;4 4-Speed",
-      "current_bid": "12,000",
+      "current_bid": "12,250",
       "ends": "2026-12-23T21:26:00+00:00",
       "title_place": "Idaho",
       "url": "https://bringatrailer.com/listing/1978-ford-f-150-126/"
@@ -8339,7 +8339,7 @@
       "year": "1965",
       "make": "Pontiac",
       "model": "Catalina Convertible",
-      "current_bid": "5,700",
+      "current_bid": "6,700",
       "ends": "2026-12-23T21:27:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/1965-pontiac-catalina-19/"
@@ -8419,7 +8419,7 @@
       "year": "1971",
       "make": "Buick",
       "model": "GS 455 Convertible",
-      "current_bid": "13,455",
+      "current_bid": "13,705",
       "ends": "2026-12-23T21:35:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1971-buick-gs-26/"
@@ -8429,7 +8429,7 @@
       "year": "2023",
       "make": "Land Rover",
       "model": "Defender 90 SE",
-      "current_bid": "1,000",
+      "current_bid": "5,000",
       "ends": "2026-12-23T21:36:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2023-land-rover-defender-90-31/"
@@ -8469,7 +8469,7 @@
       "year": "2002",
       "make": "Ford",
       "model": "Mustang Saleen S281-E Speedster 6-Speed",
-      "current_bid": "12,000",
+      "current_bid": "25,000",
       "ends": "2026-12-23T21:41:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/2002-ford-mustang-saleen-s281-e-2/"
@@ -8479,7 +8479,7 @@
       "year": "1998",
       "make": "Harley-Davidson",
       "model": "Softail Fat Boy 95th Anniversary Edition",
-      "current_bid": "2,500",
+      "current_bid": "2,911",
       "ends": "2026-12-23T21:42:00+00:00",
       "title_place": "New York",
       "url": "https://bringatrailer.com/listing/1998-harley-davidson-softail-21/"
@@ -8489,7 +8489,7 @@
       "year": "1992",
       "make": "Chevrolet",
       "model": "Camaro Z28 Convertible",
-      "current_bid": "3,000",
+      "current_bid": "3,500",
       "ends": "2026-12-23T21:43:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1992-chevrolet-camaro-z28-convertible-8/"
@@ -8509,7 +8509,7 @@
       "year": "2010",
       "make": "Maserati",
       "model": "GranTurismo Convertible",
-      "current_bid": "16,750",
+      "current_bid": "21,000",
       "ends": "2026-12-23T21:45:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2010-maserati-granturismo-convertible-10/"
@@ -8519,7 +8519,7 @@
       "year": "1991",
       "make": "Porsche",
       "model": "911 Carrera 2 Coupe",
-      "current_bid": "40,250",
+      "current_bid": "50,000",
       "ends": "2026-12-23T21:46:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1991-porsche-911-carrera-2-coupe-58/"
@@ -8589,7 +8589,7 @@
       "year": "2001",
       "make": "Land Rover",
       "model": "Range Rover 4.6 HSE Autobiography",
-      "current_bid": "14,000",
+      "current_bid": "15,000",
       "ends": "2026-12-23T21:53:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2001-land-rover-range-rover-79/"
@@ -8629,7 +8629,7 @@
       "year": "1997",
       "make": "Toyota Land",
       "model": "Cruiser FZJ80",
-      "current_bid": "11,000",
+      "current_bid": "12,500",
       "ends": "2026-12-23T21:57:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1997-toyota-land-cruiser-fzj80-312/"
@@ -8679,7 +8679,7 @@
       "year": "2009",
       "make": "Jaguar",
       "model": "Super V8",
-      "current_bid": "8,888",
+      "current_bid": "8,988",
       "ends": "2026-12-23T22:02:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2009-jaguar-super-v8-10/"
@@ -8739,7 +8739,7 @@
       "year": "2024",
       "make": "Porsche",
       "model": "911 GT3 RS Weissach",
-      "current_bid": "135",
+      "current_bid": "5,000",
       "ends": "2026-12-24T18:04:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2024-porsche-911-gt3-rs-90/"
@@ -8929,7 +8929,7 @@
       "year": "2016",
       "make": "Ferrari",
       "model": "F12berlinetta",
-      "current_bid": "85",
+      "current_bid": "300,000",
       "ends": "2026-12-24T18:23:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2016-ferrari-f12berlinetta-16/"
@@ -8959,7 +8959,7 @@
       "year": "1951",
       "make": "Willys",
       "model": "M38",
-      "current_bid": "3,000",
+      "current_bid": "3,221",
       "ends": "2026-12-24T18:26:00+00:00",
       "title_place": "Colorado",
       "url": "https://bringatrailer.com/listing/1951-willys-m38-8/"
@@ -8969,7 +8969,7 @@
       "year": "1990",
       "make": "Ferrari",
       "model": "Testarossa",
-      "current_bid": "21,000",
+      "current_bid": "22,222",
       "ends": "2026-12-24T18:27:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/1990-ferrari-testarossa-75/"
@@ -8989,7 +8989,7 @@
       "year": "1976",
       "make": "Pontiac",
       "model": "Firebird Formula 400 4-Speed",
-      "current_bid": "3,500",
+      "current_bid": "4,500",
       "ends": "2026-12-24T18:33:00+00:00",
       "title_place": "Oregon",
       "url": "https://bringatrailer.com/listing/1976-pontiac-firebird-21/"
@@ -9049,7 +9049,7 @@
       "year": "1966",
       "make": "Rolls-Royce",
       "model": "Silver Shadow",
-      "current_bid": "7,500",
+      "current_bid": "7,600",
       "ends": "2026-12-24T18:39:00+00:00",
       "title_place": "Iowa",
       "url": "https://bringatrailer.com/listing/1966-rolls-royce-silver-shadow-4/"
@@ -9059,7 +9059,7 @@
       "year": "1966",
       "make": "Chevrolet",
       "model": "C10 Stepside Pickup",
-      "current_bid": "41,250",
+      "current_bid": "4,500",
       "ends": "2026-12-24T18:40:00+00:00",
       "title_place": "Alabama",
       "url": "https://bringatrailer.com/listing/1966-chevrolet-c10-pickup-180/"
@@ -9079,7 +9079,7 @@
       "year": "2002",
       "make": "BMW",
       "model": "Z3 3.0i 5-Speed",
-      "current_bid": "326,000",
+      "current_bid": "4,000",
       "ends": "2026-12-24T18:43:00+00:00",
       "title_place": "Arizona",
       "url": "https://bringatrailer.com/listing/2002-bmw-z3-104/"
@@ -9089,7 +9089,7 @@
       "year": "2020",
       "make": "Porsche",
       "model": "Panamera Turbo S E-Hybrid",
-      "current_bid": "8,000",
+      "current_bid": "11,031",
       "ends": "2026-12-24T18:44:00+00:00",
       "title_place": "Utah",
       "url": "https://bringatrailer.com/listing/2020-porsche-panamera-turbo-s-e-hybrid-2/"
@@ -9099,7 +9099,7 @@
       "year": "1996",
       "make": "Chevrolet",
       "model": "Blazer LS 4&#215;4",
-      "current_bid": "227,000",
+      "current_bid": "388,888",
       "ends": "2026-12-24T18:45:00+00:00",
       "title_place": "Indiana",
       "url": "https://bringatrailer.com/listing/1996-chevrolet-blazer-7/"
@@ -9119,7 +9119,7 @@
       "year": "2014",
       "make": "Audi",
       "model": "A6 TDI Prestige",
-      "current_bid": "1,776",
+      "current_bid": "3,995",
       "ends": "2026-12-24T18:48:00+00:00",
       "title_place": "Illinois",
       "url": "https://bringatrailer.com/listing/2014-audi-a6-18/"
@@ -9139,7 +9139,7 @@
       "year": "1971",
       "make": "Ford",
       "model": "Bronco 4-Speed",
-      "current_bid": "10,000",
+      "current_bid": "12,500",
       "ends": "2026-12-24T18:51:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1971-ford-bronco-263/"
@@ -9149,7 +9149,7 @@
       "year": "1957",
       "make": "Chevrolet",
       "model": "Bel Air 2-Door Hardtop",
-      "current_bid": "4,000",
+      "current_bid": "6,000",
       "ends": "2026-12-24T18:52:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/1957-chevrolet-bel-air-409/"
@@ -9209,7 +9209,7 @@
       "year": "1989",
       "make": "Jeep",
       "model": "Wrangler 4.2 5-Speed",
-      "current_bid": "5,200",
+      "current_bid": "8,900",
       "ends": "2026-12-24T18:58:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/1989-jeep-wrangler-92/"
@@ -9219,7 +9219,7 @@
       "year": "2002",
       "make": "Hummer",
       "model": "H1 Open Top",
-      "current_bid": "10,000",
+      "current_bid": "10,300",
       "ends": "2026-12-24T18:59:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/2002-hummer-h1-29/"
@@ -9239,7 +9239,7 @@
       "year": "2022",
       "make": "Harley-Davidson",
       "model": "Low Rider El Diablo",
-      "current_bid": "2,000",
+      "current_bid": "3,666",
       "ends": "2026-12-24T19:01:00+00:00",
       "title_place": "Delaware",
       "url": "https://bringatrailer.com/listing/2022-harley-davidson-low-rider-s-3/"
@@ -9269,7 +9269,7 @@
       "year": "1999",
       "make": "Jeep",
       "model": "Wrangler Sport 4.0 5-Speed",
-      "current_bid": "0",
+      "current_bid": "100",
       "ends": "2026-12-24T19:04:00+00:00",
       "title_place": "Massachusetts",
       "url": "https://bringatrailer.com/listing/1999-jeep-wrangler-119-2/"
@@ -9279,7 +9279,7 @@
       "year": "1954",
       "make": "Packard",
       "model": "Clipper Deluxe 4-Door Sedan Project",
-      "current_bid": "326,000",
+      "current_bid": "388,888",
       "ends": "2026-12-24T19:05:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1954-packard-clipper-deluxe-3/"
@@ -9289,7 +9289,7 @@
       "year": "1990",
       "make": "Chevrolet",
       "model": "Corvette ZR-1",
-      "current_bid": "10,350",
+      "current_bid": "10,600",
       "ends": "2026-12-24T19:06:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/1990-chevrolet-corvette-zr-1-212/"
@@ -9319,7 +9319,7 @@
       "year": "1930",
       "make": "Ford",
       "model": "Model A Huckster",
-      "current_bid": "3,500",
+      "current_bid": "5,500",
       "ends": "2026-12-24T19:09:00+00:00",
       "title_place": "Delaware",
       "url": "https://bringatrailer.com/listing/1930-ford-model-a-376/"
@@ -9329,7 +9329,7 @@
       "year": "2009",
       "make": "Chevrolet",
       "model": "HHR SS Panel 5-Speed",
-      "current_bid": "5,000",
+      "current_bid": "6,200",
       "ends": "2026-12-24T19:10:00+00:00",
       "title_place": "Alabama",
       "url": "https://bringatrailer.com/listing/2009-chevrolet-hhr-ss-3/"
@@ -9339,7 +9339,7 @@
       "year": "1995",
       "make": "Land Rover",
       "model": "Range Rover County Classic SWB",
-      "current_bid": "5,600",
+      "current_bid": "6,000",
       "ends": "2026-12-24T19:11:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1995-land-rover-range-rover-county-classic-51/"
@@ -9349,7 +9349,7 @@
       "year": "1977",
       "make": "Lincoln",
       "model": "Continental Mark V Givenchy Edition",
-      "current_bid": "326,000",
+      "current_bid": "400,226",
       "ends": "2026-12-24T19:12:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1977-lincoln-continental-mark-v-40/"
@@ -9359,7 +9359,7 @@
       "year": "2017",
       "make": "BMW",
       "model": "M6 Coupe Competition Package",
-      "current_bid": "1,000",
+      "current_bid": "12,000",
       "ends": "2026-12-24T19:13:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2017-bmw-m6-coupe-7/"
@@ -9369,7 +9369,7 @@
       "year": "1978",
       "make": "Chevrolet",
       "model": "Corvette Pace Car Edition L82",
-      "current_bid": "2,000",
+      "current_bid": "14,911",
       "ends": "2026-12-24T19:14:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1978-chevrolet-corvette-304/"
@@ -9399,7 +9399,7 @@
       "year": "2017",
       "make": "Mercedes-AMG",
       "model": "SL63",
-      "current_bid": "1,000",
+      "current_bid": "25,555",
       "ends": "2026-12-24T19:19:00+00:00",
       "title_place": "Florida",
       "url": "https://bringatrailer.com/listing/2017-mercedes-amg-sl63-5/"
@@ -9439,7 +9439,7 @@
       "year": "1994",
       "make": "BMW",
       "model": "540i",
-      "current_bid": "540",
+      "current_bid": "650",
       "ends": "2026-12-24T19:23:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1994-bmw-540i-27/"
@@ -9449,7 +9449,7 @@
       "year": "1966",
       "make": "Ford",
       "model": "Mustang Coupe",
-      "current_bid": "500",
+      "current_bid": "650",
       "ends": "2026-12-24T19:24:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/1966-ford-mustang-1114/"
@@ -9459,7 +9459,7 @@
       "year": "2020",
       "make": "BMW",
       "model": "M2 CS 6-Speed",
-      "current_bid": "40,000",
+      "current_bid": "41,000",
       "ends": "2026-12-24T19:25:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/2020-bmw-m2-cs-76/"
@@ -9499,7 +9499,7 @@
       "year": "2016",
       "make": "Alfa Romeo",
       "model": "4C Spider",
-      "current_bid": "30,000",
+      "current_bid": "32,500",
       "ends": "2026-12-24T19:28:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2016-alfa-romeo-4c-spider-22/"
@@ -9509,7 +9509,7 @@
       "year": "1973",
       "make": "Mercury",
       "model": "Cougar Convertible",
-      "current_bid": "326,000",
+      "current_bid": "1,000",
       "ends": "2026-12-24T19:29:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1973-mercury-cougar-15/"
@@ -9529,7 +9529,7 @@
       "year": "2014",
       "make": "Toyota",
       "model": "FJ Cruiser Trail Teams Ultimate Edition",
-      "current_bid": "15,000",
+      "current_bid": "17,777",
       "ends": "2026-12-24T19:31:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2014-toyota-fj-cruiser-269/"
@@ -9549,7 +9549,7 @@
       "year": "2002",
       "make": "BMW",
       "model": "325xi Sport Wagon 5-Speed",
-      "current_bid": "2,800",
+      "current_bid": "2,900",
       "ends": "2026-12-24T19:34:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/2002-bmw-325xi-sport-wagon-20/"
@@ -9569,7 +9569,7 @@
       "year": "2001",
       "make": "Jeep",
       "model": "Cherokee Limited",
-      "current_bid": "8,500",
+      "current_bid": "15,000",
       "ends": "2026-12-24T19:37:00+00:00",
       "title_place": "Oklahoma",
       "url": "https://bringatrailer.com/listing/2001-jeep-cherokee-242/"
@@ -9579,7 +9579,7 @@
       "year": "2001",
       "make": "Jaguar",
       "model": "S-Type",
-      "current_bid": "326,000",
+      "current_bid": "388,888",
       "ends": "2026-12-24T19:38:00+00:00",
       "title_place": "Delaware",
       "url": "https://bringatrailer.com/listing/2001-jaguar-s-type-15/"
@@ -9589,7 +9589,7 @@
       "year": "1994",
       "make": "Mazda",
       "model": "MX-5 Miata 5-Speed",
-      "current_bid": "6,900",
+      "current_bid": "8,765",
       "ends": "2026-12-24T19:39:00+00:00",
       "title_place": "Maryland",
       "url": "https://bringatrailer.com/listing/1994-mazda-mx-5-miata-147/"
@@ -9599,7 +9599,7 @@
       "year": "1989",
       "make": "Mercedes-Benz",
       "model": "560SEC",
-      "current_bid": "12,560",
+      "current_bid": "15,000",
       "ends": "2026-12-24T19:40:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sec-65/"
@@ -9639,7 +9639,7 @@
       "year": "1994",
       "make": "Ford",
       "model": "F-350 XLT Crew Cab 7.5L 4&#215;4",
-      "current_bid": "326,000",
+      "current_bid": "2,500",
       "ends": "2026-12-24T19:45:00+00:00",
       "title_place": "North Dakota",
       "url": "https://bringatrailer.com/listing/1994-ford-f-350-71/"
@@ -9649,7 +9649,7 @@
       "year": "2012",
       "make": "Jeep",
       "model": "Wrangler Unlimited Sport",
-      "current_bid": "326,000",
+      "current_bid": "500",
       "ends": "2026-12-24T19:45:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2012-jeep-wrangler-unlimited-52/"
@@ -9659,7 +9659,7 @@
       "year": "1978",
       "make": "Cadillac",
       "model": "Eldorado Biarritz",
-      "current_bid": "1,100",
+      "current_bid": "1,500",
       "ends": "2026-12-24T19:46:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1978-cadillac-eldorado-biarritz-51/"
@@ -9699,7 +9699,7 @@
       "year": "1993",
       "make": "Toyota",
       "model": "Supra Turbo 6-Speed",
-      "current_bid": "150",
+      "current_bid": "20,000",
       "ends": "2026-12-24T19:50:00+00:00",
       "title_place": "Texas",
       "url": "https://bringatrailer.com/listing/1993-toyota-supra-200/"
@@ -9709,7 +9709,7 @@
       "year": "2020",
       "make": "Audi",
       "model": "R8 V10 Performance Coupe",
-      "current_bid": "8,999",
+      "current_bid": "50,000",
       "ends": "2026-12-24T19:52:00+00:00",
       "title_place": "Nevada",
       "url": "https://bringatrailer.com/listing/2020-audi-r8-v10-performance-coupe-9/"
@@ -9729,7 +9729,7 @@
       "year": "2010",
       "make": "Cadillac",
       "model": "CTS-V",
-      "current_bid": "16,666",
+      "current_bid": "16,916",
       "ends": "2026-12-24T19:54:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2010-cadillac-cts-v-13/"
@@ -9749,7 +9749,7 @@
       "year": "2009",
       "make": "Audi",
       "model": "Q5 3.2",
-      "current_bid": "0",
+      "current_bid": "100",
       "ends": "2026-12-24T19:56:00+00:00",
       "title_place": "Maryland",
       "url": "https://bringatrailer.com/listing/2009-audi-q5-3/"
@@ -9759,7 +9759,7 @@
       "year": "1994",
       "make": "Ford",
       "model": "Ranger XLT SuperCab 4.0L",
-      "current_bid": "1,200",
+      "current_bid": "2,000",
       "ends": "2026-12-24T19:57:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1994-ford-ranger-21/"
@@ -9769,7 +9769,7 @@
       "year": "1969",
       "make": "Chevrolet",
       "model": "Camaro Z/28 4-Speed",
-      "current_bid": "35,000",
+      "current_bid": "50,500",
       "ends": "2026-12-24T19:58:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-z-28-317/"
@@ -9779,7 +9779,7 @@
       "year": "2014",
       "make": "Mercedes-Benz",
       "model": "GL450",
-      "current_bid": "326,000",
+      "current_bid": "3,000",
       "ends": "2026-12-24T19:59:00+00:00",
       "title_place": "South Carolina",
       "url": "https://bringatrailer.com/listing/2014-mercedes-benz-gl450-18/"
@@ -9799,7 +9799,7 @@
       "year": "2005",
       "make": "Maybach",
       "model": "57",
-      "current_bid": "1,000",
+      "current_bid": "2,600",
       "ends": "2026-12-24T20:01:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2005-maybach-57-13/"
@@ -9829,7 +9829,7 @@
       "year": "1958",
       "make": "Chevrolet",
       "model": "Bel Air Impala 2-Door Sport Coupe 348",
-      "current_bid": "85",
+      "current_bid": "15,000",
       "ends": "2026-12-24T20:05:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/1958-chevrolet-bel-air-impala-8/"
@@ -9859,7 +9859,7 @@
       "year": "1957",
       "make": "Chevrolet",
       "model": "Bel Air Nomad",
-      "current_bid": "25,000",
+      "current_bid": "36,000",
       "ends": "2026-12-24T20:08:00+00:00",
       "title_place": "Michigan",
       "url": "https://bringatrailer.com/listing/1957-chevrolet-nomad-37/"
@@ -9869,7 +9869,7 @@
       "year": "2023",
       "make": "Porsche",
       "model": "911 Carrera S Coupe 7-Speed",
-      "current_bid": "326,000",
+      "current_bid": "400,226",
       "ends": "2026-12-24T20:09:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/2023-porsche-911-carrera-s-coupe-8/"
@@ -9879,7 +9879,7 @@
       "year": "2023",
       "make": "BMW",
       "model": "M8 Competition Convertible",
-      "current_bid": "10,000",
+      "current_bid": "35,555",
       "ends": "2026-12-24T20:10:00+00:00",
       "title_place": "Virginia",
       "url": "https://bringatrailer.com/listing/2023-bmw-m8-competition-16/"
@@ -9889,7 +9889,7 @@
       "year": "1941",
       "make": "Plymouth",
       "model": "P12 Special Deluxe Business Coupe",
-      "current_bid": "326,000",
+      "current_bid": "376,000",
       "ends": "2026-12-24T20:12:00+00:00",
       "title_place": "Pennsylvania",
       "url": "https://bringatrailer.com/listing/1941-plymouth-p12-special-deluxe-business-coupe/"
@@ -9939,7 +9939,7 @@
       "year": "1974",
       "make": "Jaguar",
       "model": "E-Type Series III Roadster V12",
-      "current_bid": "30,000",
+      "current_bid": "34,911",
       "ends": "2026-12-24T20:18:00+00:00",
       "title_place": "Oregon",
       "url": "https://bringatrailer.com/listing/1974-jaguar-e-type-series-iii-roadster-v12-50/"
@@ -9949,7 +9949,7 @@
       "year": "2004",
       "make": "Honda",
       "model": "S2000",
-      "current_bid": "2,000",
+      "current_bid": "20,004",
       "ends": "2026-12-24T20:19:00+00:00",
       "title_place": "North Carolina",
       "url": "https://bringatrailer.com/listing/2004-honda-s2000-246/"
@@ -9979,7 +9979,7 @@
       "year": "1957",
       "make": "Chevrolet",
       "model": "Corvette",
-      "current_bid": "10,000",
+      "current_bid": "11,000",
       "ends": "2026-12-24T20:23:00+00:00",
       "title_place": "Missouri",
       "url": "https://bringatrailer.com/listing/1957-chevrolet-corvette-193/"
@@ -9999,7 +9999,7 @@
       "year": "2026",
       "make": "Porsche",
       "model": "Taycan 4S Cross Turismo",
-      "current_bid": "42,000",
+      "current_bid": "51,000",
       "ends": "2026-12-24T20:25:00+00:00",
       "title_place": "North Carolina",
       "url": "https://bringatrailer.com/listing/2026-porsche-taycan-4s-cross-turismo/"
@@ -10019,7 +10019,7 @@
       "year": "1971",
       "make": "Hawke",
       "model": "DL6B",
-      "current_bid": "326,000",
+      "current_bid": "376,000",
       "ends": "2026-12-24T20:28:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1971-hawke-dl6b/"
@@ -10029,7 +10029,7 @@
       "year": "2007",
       "make": "Mercedes-Benz",
       "model": "SL550 50th Anniversary Edition",
-      "current_bid": "326,000",
+      "current_bid": "1,600",
       "ends": "2026-12-24T20:29:00+00:00",
       "title_place": "Oregon",
       "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl550-194/"
@@ -10049,7 +10049,7 @@
       "year": "1971",
       "make": "Chevrolet",
       "model": "Chevelle Malibu Convertible",
-      "current_bid": "1,500",
+      "current_bid": "5,000",
       "ends": "2026-12-24T20:31:00+00:00",
       "title_place": "Missouri",
       "url": "https://bringatrailer.com/listing/1971-chevrolet-chevelle-malibu-53/"
@@ -10059,7 +10059,7 @@
       "year": "1999",
       "make": "Ford",
       "model": "Escort LX Sedan",
-      "current_bid": "326,000",
+      "current_bid": "1,000",
       "ends": "2026-12-24T20:32:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1999-ford-escort-4/"
@@ -10069,7 +10069,7 @@
       "year": "1988",
       "make": "Mercedes-Benz",
       "model": "560SEL",
-      "current_bid": "0",
+      "current_bid": "560",
       "ends": "2026-12-24T20:33:00+00:00",
       "title_place": "Indiana",
       "url": "https://bringatrailer.com/listing/1988-mercedes-benz-560sel-53/"
@@ -10089,7 +10089,7 @@
       "year": "2024",
       "make": "INEOS",
       "model": "Grenadier Fieldmaster Edition",
-      "current_bid": "2,024",
+      "current_bid": "8,100",
       "ends": "2026-12-24T20:36:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/2024-ineos-grenadier-63/"
@@ -10099,7 +10099,7 @@
       "year": "2005",
       "make": "Maserati",
       "model": "Quattroporte",
-      "current_bid": "3,005",
+      "current_bid": "12,500",
       "ends": "2026-12-24T20:37:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2005-maserati-quattroporte-48/"
@@ -10119,7 +10119,7 @@
       "year": "2023",
       "make": "Land Rover",
       "model": "Range Rover P530 SE",
-      "current_bid": "0",
+      "current_bid": "25,555",
       "ends": "2026-12-24T20:39:00+00:00",
       "title_place": "Ohio",
       "url": "https://bringatrailer.com/listing/2023-land-rover-range-rover-all-trims-15/"
@@ -10129,7 +10129,7 @@
       "year": "1996",
       "make": "Daihatsu",
       "model": "Hijet 4WD 5-Speed Fire Truck",
-      "current_bid": "326,000",
+      "current_bid": "1,911",
       "ends": "2026-12-24T20:40:00+00:00",
       "title_place": "Washington",
       "url": "https://bringatrailer.com/listing/1996-daihatsu-hijet-1309/"
@@ -10139,7 +10139,7 @@
       "year": "2006",
       "make": "GMC",
       "model": "Sierra 1500 Extended Cab SLE2 Sierra Performance Edition",
-      "current_bid": "250",
+      "current_bid": "6,500",
       "ends": "2026-12-24T20:41:00+00:00",
       "title_place": "Nevada",
       "url": "https://bringatrailer.com/listing/2006-gmc-sierra-1500-14-2/"
@@ -10149,7 +10149,7 @@
       "year": "2018",
       "make": "BMW",
       "model": "M3 Competition Package 6-Speed",
-      "current_bid": "75,500",
+      "current_bid": "22,000",
       "ends": "2026-12-24T20:42:00+00:00",
       "title_place": "New Jersey",
       "url": "https://bringatrailer.com/listing/2018-bmw-m3-62/"
@@ -10169,7 +10169,7 @@
       "year": "1969",
       "make": "Shelby",
       "model": "Mustang GT500",
-      "current_bid": "17,000",
+      "current_bid": "65,000",
       "ends": "2026-12-24T20:44:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/1969-shelby-mustang-gt500-34/"
@@ -10179,7 +10179,7 @@
       "year": "1994",
       "make": "GMC",
       "model": "Suburban K1500 SLE 4\u00d74",
-      "current_bid": "0",
+      "current_bid": "7,500",
       "ends": "2026-12-24T20:45:00+00:00",
       "title_place": "Idaho",
       "url": "https://bringatrailer.com/listing/1994-gmc-suburban-k1500-4/"
@@ -10189,7 +10189,7 @@
       "year": "1966",
       "make": "Morris",
       "model": "Minor 1000 Traveller",
-      "current_bid": "326,000",
+      "current_bid": "400,226",
       "ends": "2026-12-24T20:46:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1966-morris-minor-1000-traveller-2/"
@@ -10209,7 +10209,7 @@
       "year": "1980",
       "make": "John",
       "model": "Deere Liquifire 440 Project",
-      "current_bid": "326,000",
+      "current_bid": "500",
       "ends": "2026-12-24T20:48:00+00:00",
       "title_place": null,
       "url": "https://bringatrailer.com/listing/1980-john-deere-liquifire/"
@@ -10219,7 +10219,7 @@
       "year": "1999",
       "make": "Ski-Doo",
       "model": "Grand Touring 583 w/Triton Trailer",
-      "current_bid": "727",
+      "current_bid": "876",
       "ends": "2026-12-24T20:49:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1999-ski-doo-grand-touring-583/"
@@ -10229,7 +10229,7 @@
       "year": "1967",
       "make": "Volkswagen",
       "model": "Beetle",
-      "current_bid": "326,000",
+      "current_bid": "2,600",
       "ends": "2026-12-24T20:50:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/1967-volkswagen-beetle-258/"
@@ -10239,7 +10239,7 @@
       "year": "1998",
       "make": "Mercedes-Benz",
       "model": "C280",
-      "current_bid": "326,000",
+      "current_bid": "400,226",
       "ends": "2026-12-24T20:53:00+00:00",
       "title_place": "California",
       "url": "https://bringatrailer.com/listing/1998-mercedes-benz-c280-2/"
@@ -10249,7 +10249,7 @@
       "year": "2010",
       "make": "Mercedes-Benz",
       "model": "S550 4MATIC",
-      "current_bid": "0",
+      "current_bid": "1,000",
       "ends": "2026-12-24T20:54:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2010-mercedes-benz-s550-45/"
@@ -10269,7 +10269,7 @@
       "year": "2009",
       "make": "Ferrari",
       "model": "430 Scuderia",
-      "current_bid": "326,000",
+      "current_bid": "250,000",
       "ends": "2026-12-28T18:05:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/2009-ferrari-430-scuderia-24/"
@@ -10279,7 +10279,7 @@
       "year": "1994",
       "make": "Porsche",
       "model": "911 Turbo S 3.6 X85 Flachbau",
-      "current_bid": "100,000",
+      "current_bid": "300,964",
       "ends": "2026-12-28T18:10:00+00:00",
       "title_place": "Montana",
       "url": "https://bringatrailer.com/listing/1994-porsche-911-turbo-s-x85-flachbau/"
@@ -10289,7 +10289,7 @@
       "year": "1991",
       "make": "Porsche",
       "model": "911 Turbo WLS",
-      "current_bid": "17,911",
+      "current_bid": "125,000",
       "ends": "2026-12-28T18:15:00+00:00",
       "title_place": "Georgia",
       "url": "https://bringatrailer.com/listing/1991-porsche-911-turbo-110/"
