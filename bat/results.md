@@ -1,4 +1,4 @@
-# BaT scan — last run 2026-12-28 03:52 UTC
+# BaT scan — last run 2026-12-28 15:08 UTC
 
 Window: all live auctions closing within 14 days (effectively all); filter by days-left/make/title-place in the dashboard
 
@@ -7,147 +7,147 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2021 | Lamborghini | Aventador LP770-4 SVJ Roadster | $1,100,000 | 2026-12-28T18:00:00+00:00 | Florida |
 | 2009 | Ferrari | 430 Scuderia | $550,000 | 2026-12-28T18:05:00+00:00 | Montana |
 | 1994 | Porsche | 911 Turbo S 3.6 X85 Flachbau | $600,000 | 2026-12-28T18:10:00+00:00 | Montana |
-| 1991 | Porsche | 911 Turbo WLS | $200,000 | 2026-12-28T18:15:00+00:00 | Georgia |
-| 2018 | Porsche | 911 GT2 RS Weissach | $425,000 | 2026-12-28T18:20:00+00:00 | Texas |
+| 1991 | Porsche | 911 Turbo WLS | $203,000 | 2026-12-28T18:15:00+00:00 | Georgia |
+| 2018 | Porsche | 911 GT2 RS Weissach | $433,000 | 2026-12-28T18:20:00+00:00 | Texas |
 | 2001 | Volkswagen | New Beetle RSi #1 and #250 | $1,100,000 | 2026-12-28T18:25:00+00:00 | Not found |
-| 1973 | Ferrari | Dino 246 GTS | $305,000 | 2026-12-28T18:30:00+00:00 | California |
-| 2011 | Mercedes-Benz | SLS AMG | $205,000 | 2026-12-28T18:35:00+00:00 | Texas |
-| 1971 | Porsche | 911E Coupe | $125,000 | 2026-12-28T18:36:00+00:00 | New Jersey |
+| 1973 | Ferrari | Dino 246 GTS | $310,000 | 2026-12-28T18:30:00+00:00 | California |
+| 2011 | Mercedes-Benz | SLS AMG | $206,000 | 2026-12-28T18:35:00+00:00 | Texas |
+| 1971 | Porsche | 911E Coupe | $145,000 | 2026-12-28T18:36:00+00:00 | New Jersey |
 | 1956 | Chevrolet | Bel Air Nomad | $59,000 | 2026-12-28T18:37:00+00:00 | Arizona |
 | 1969 | Toyota Land | Cruiser FJ40 | $17,000 | 2026-12-28T18:38:00+00:00 | Georgia |
-| 1968 | Chevrolet | Camaro Coupe | $30,500 | 2026-12-28T18:39:00+00:00 | Texas |
-| 1997 | Ford | F-250 HD XLT Crew Cab Power Stroke 4&#215;4 | $11,111 | 2026-12-28T18:40:00+00:00 | Alabama |
-| 2012 | Mazda | MX-5 Miata Sport 5-Speed | $9,100 | 2026-12-28T18:41:00+00:00 | Michigan |
+| 1968 | Chevrolet | Camaro Coupe | $33,000 | 2026-12-28T18:39:00+00:00 | Texas |
+| 1997 | Ford | F-250 HD XLT Crew Cab Power Stroke 4&#215;4 | $12,500 | 2026-12-28T18:40:00+00:00 | Alabama |
+| 2012 | Mazda | MX-5 Miata Sport 5-Speed | $9,200 | 2026-12-28T18:41:00+00:00 | Michigan |
 | 2013 | Porsche | Cayenne Turbo | $14,500 | 2026-12-28T18:42:00+00:00 | South Carolina |
-| 1976 | Honda | CB750 | $10,750 | 2026-12-28T18:43:00+00:00 | California |
-| 1991 | Mercury | Capri XR2 5-Speed | $4,900 | 2026-12-28T18:44:00+00:00 | Michigan |
+| 1976 | Honda | CB750 | $11,111 | 2026-12-28T18:43:00+00:00 | California |
+| 1991 | Mercury | Capri XR2 5-Speed | $5,000 | 2026-12-28T18:44:00+00:00 | Michigan |
 | 1974 | Porsche | 911 Carrera RSR 3.0 Operating Manual | $800 | 2026-12-28T18:45:00+00:00 | Not found |
-| 1995 | Mercedes-Benz | SL500 | $11,000 | 2026-12-28T18:46:00+00:00 | Nevada |
+| 1995 | Mercedes-Benz | SL500 | $11,800 | 2026-12-28T18:46:00+00:00 | Nevada |
 | 2015 | Porsche | Macan S | $11,000 | 2026-12-28T18:47:00+00:00 | California |
-| 1975 | Ford | Bronco | $18,500 | 2026-12-28T18:49:00+00:00 | California |
-| 1970 | Porsche | 911T Coupe 5-Speed | $47,500 | 2026-12-28T18:50:00+00:00 | California |
+| 1975 | Ford | Bronco | $18,750 | 2026-12-28T18:49:00+00:00 | California |
+| 1970 | Porsche | 911T Coupe 5-Speed | $49,911 | 2026-12-28T18:50:00+00:00 | California |
 | 2013 | Bentley | Continental GTC V8 Le Mans Edition | $45,000 | 2026-12-28T18:51:00+00:00 | Massachusetts |
-| 1976 | Ford | F-250 Ranger Highboy 4×4 4-Speed | $18,500 | 2026-12-28T18:53:00+00:00 | Oregon |
-| 1965 | Mercury | Monterey 2-Door Fastback Hardtop | $20,500 | 2026-12-28T18:54:00+00:00 | Pennsylvania |
-| 1993 | Daihatsu | Hijet 4WD 4-Speed | $4,200 | 2026-12-28T18:55:00+00:00 | Washington |
+| 1976 | Ford | F-250 Ranger Highboy 4×4 4-Speed | $20,000 | 2026-12-28T18:53:00+00:00 | Oregon |
+| 1965 | Mercury | Monterey 2-Door Fastback Hardtop | $21,000 | 2026-12-28T18:54:00+00:00 | Pennsylvania |
+| 1993 | Daihatsu | Hijet 4WD 4-Speed | $5,150 | 2026-12-28T18:55:00+00:00 | Washington |
 | 1969 | Mercury | Cougar 390 3-Speed | $12,500 | 2026-12-28T18:56:00+00:00 | Virginia |
 | 2002 | Toyota Land | Cruiser UZJ100 | $23,000 | 2026-12-28T18:57:00+00:00 | Pennsylvania |
-| 2017 | Audi | Q7 3.0T Prestige | $11,001 | 2026-12-28T18:58:00+00:00 | Georgia |
+| 2017 | Audi | Q7 3.0T Prestige | $11,500 | 2026-12-28T18:58:00+00:00 | Georgia |
 | 1969 | Chevrolet | Camaro Coupe 6-Speed | $55,000 | 2026-12-28T18:59:00+00:00 | Texas |
 | 2022 | Vanderhall | Carmel Blackjack | $17,911 | 2026-12-28T19:00:00+00:00 | California |
 | 1987 | Ferrari | Testarossa | $126,001 | 2026-12-28T19:01:00+00:00 | Connecticut |
 | 2016 | Dodge | Viper SRT ACR | $201,777 | 2026-12-28T19:02:00+00:00 | North Carolina |
-| 2024 | Chevrolet | Corvette Z06 Convertible 2LZ | $75,000 | 2026-12-28T19:03:00+00:00 | Nevada |
+| 2024 | Chevrolet | Corvette Z06 Convertible 2LZ | $76,000 | 2026-12-28T19:03:00+00:00 | Nevada |
 | 1987 | Porsche | 911 Turbo Coupe | $0 | 2026-12-28T19:04:00+00:00 | Not found |
 | 2006 | Cadillac | XLR Star Black Limited Edition | $13,450 | 2026-12-28T19:05:00+00:00 | California |
 | 1972 | Ford | Bronco | $155,000 | 2026-12-28T19:06:00+00:00 | Texas |
 | 1991 | Porsche | 911 Turbo | $245,000 | 2026-12-28T19:07:00+00:00 | New Hampshire |
 | 2003 | Porsche | 911 Carrera Cabriolet 6-Speed | $40,250 | 2026-12-28T19:08:00+00:00 | California |
 | 1991 | Honda | Civic Si | $15,700 | 2026-12-28T19:10:00+00:00 | California |
-| 2024 | Mini | Cooper Hardtop 2-Door 6-Speed | $6,299 | 2026-12-28T19:11:00+00:00 | Montana |
-| 2013 | Audi | A8L 4.0T | $9,750 | 2026-12-28T19:12:00+00:00 | California |
-| 1946 | Ford | Super Deluxe Coupe 3-Speed | $8,000 | 2026-12-28T19:13:00+00:00 | Washington |
+| 2024 | Mini | Cooper Hardtop 2-Door 6-Speed | $8,111 | 2026-12-28T19:11:00+00:00 | Montana |
+| 2013 | Audi | A8L 4.0T | $9,950 | 2026-12-28T19:12:00+00:00 | California |
+| 1946 | Ford | Super Deluxe Coupe 3-Speed | $8,500 | 2026-12-28T19:13:00+00:00 | Washington |
 | 1961 | Studebaker | Hawk 4-Speed | $12,000 | 2026-12-28T19:14:00+00:00 | Oregon |
 | 1972 | Oldsmobile | 442 Hardtop Coupe | $15,300 | 2026-12-28T19:15:00+00:00 | California |
 | 1997 | Chevrolet | Corvette Coupe | $11,250 | 2026-12-28T19:16:00+00:00 | Virginia |
 | 2017 | Ford | Shelby F-150 Lariat SuperCrew 4×4 | $28,250 | 2026-12-28T19:17:00+00:00 | Washington |
 | 1971 | Porsche | 911T Type 911/03 Engine &#038; Transaxle | $8,200 | 2026-12-28T19:18:00+00:00 | Not found |
 | 2016 | BMW | Z4 sDrive35is M Sport | $28,000 | 2026-12-28T19:19:00+00:00 | Florida |
-| 2005 | Jeep | Wrangler X Rocky Mountain Edition 4.0 | $5,850 | 2026-12-28T19:20:00+00:00 | New Jersey |
-| 1991 | Acura | NSX 6-Speed | $70,500 | 2026-12-28T19:21:00+00:00 | Georgia |
-| 2004 | Mercedes-Benz | C230 Kompressor Sport Sedan | $2,900 | 2026-12-28T19:22:00+00:00 | California |
-| 2023 | Wolf | Racing Cars GB08 Thunder | $12,800 | 2026-12-28T19:24:00+00:00 | Not found |
+| 2005 | Jeep | Wrangler X Rocky Mountain Edition 4.0 | $6,100 | 2026-12-28T19:20:00+00:00 | New Jersey |
+| 1991 | Acura | NSX 6-Speed | $75,000 | 2026-12-28T19:21:00+00:00 | Georgia |
+| 2004 | Mercedes-Benz | C230 Kompressor Sport Sedan | $4,250 | 2026-12-28T19:22:00+00:00 | California |
+| 2023 | Wolf | Racing Cars GB08 Thunder | $14,000 | 2026-12-28T19:24:00+00:00 | Not found |
 | 2021 | Jeep | Wrangler Unlimited Rubicon | $23,274 | 2026-12-28T19:25:00+00:00 | Not found |
 | 1969 | Honda | CM91 Super Cub | $750 | 2026-12-28T19:26:00+00:00 | Minnesota |
-| 1985 | Chevrolet | Camaro IROC-Z | $16,277 | 2026-12-28T19:26:00+00:00 | New Jersey |
-| 2013 | Jaguar | XKR Convertible | $26,000 | 2026-12-28T19:27:00+00:00 | Nevada |
+| 1985 | Chevrolet | Camaro IROC-Z | $18,000 | 2026-12-28T19:26:00+00:00 | New Jersey |
+| 2013 | Jaguar | XKR Convertible | $29,000 | 2026-12-28T19:27:00+00:00 | Nevada |
 | 1972 | Chevrolet | Chevelle Malibu Convertible | $28,500 | 2026-12-28T19:29:00+00:00 | Iowa |
-| 2015 | Mercedes-Benz | G550 | $33,500 | 2026-12-28T19:31:00+00:00 | Ohio |
-| 2022 | Porsche | 911 GT3 6-Speed | $153,000 | 2026-12-28T19:33:00+00:00 | Indiana |
-| 1963 | .5 | Ford Galaxie 500 Fastback R-Code 427 4-Speed | $39,000 | 2026-12-28T19:34:00+00:00 | Minnesota |
+| 2015 | Mercedes-Benz | G550 | $34,250 | 2026-12-28T19:31:00+00:00 | Ohio |
+| 2022 | Porsche | 911 GT3 6-Speed | $160,000 | 2026-12-28T19:33:00+00:00 | Indiana |
+| 1963 | .5 | Ford Galaxie 500 Fastback R-Code 427 4-Speed | $41,500 | 2026-12-28T19:34:00+00:00 | Minnesota |
 | 1982 | DeLorean | DMC-12 5-Speed | $1,100,000 | 2026-12-28T19:35:00+00:00 | Not found |
-| 1967 | Ford | F-250 Custom Highboy 4×4 4-Speed | $46,250 | 2026-12-28T19:36:00+00:00 | Montana |
+| 1967 | Ford | F-250 Custom Highboy 4×4 4-Speed | $46,750 | 2026-12-28T19:36:00+00:00 | Montana |
 | 1972 | Chevrolet | Nova Coupe | $13,500 | 2026-12-28T19:37:00+00:00 | Ohio |
 | 1974 | Pontiac | Firebird Trans Am 455 4-Speed | $20,750 | 2026-12-28T19:37:00+00:00 | Missouri |
-| 1991 | Maserati | Shamal | $38,250 | 2026-12-28T19:38:00+00:00 | Tennessee |
-| 2017 | Mercedes-Benz | C63 S AMG Cabriolet | $20,000 | 2026-12-28T19:39:00+00:00 | Florida |
+| 1991 | Maserati | Shamal | $39,000 | 2026-12-28T19:38:00+00:00 | Tennessee |
+| 2017 | Mercedes-Benz | C63 S AMG Cabriolet | $22,000 | 2026-12-28T19:39:00+00:00 | Florida |
 | 1953 | Ford | F-100 | $22,250 | 2026-12-28T19:40:00+00:00 | New York |
 | 1970 | Chevrolet | Corvette Coupe 4-Speed | $27,000 | 2026-12-28T19:41:00+00:00 | Wisconsin |
-| 1949 | Diamond | T 306 Stake-Bed Truck | $5,300 | 2026-12-28T19:42:00+00:00 | Indiana |
-| 1970 | Volvo | 1800E | $8,000 | 2026-12-28T19:43:00+00:00 | California |
-| 1975 | Dodge | Coronet Brougham 2-Door Hardtop | $2,667 | 2026-12-28T19:44:00+00:00 | Kentucky |
+| 1949 | Diamond | T 306 Stake-Bed Truck | $5,400 | 2026-12-28T19:42:00+00:00 | Indiana |
+| 1970 | Volvo | 1800E | $8,100 | 2026-12-28T19:43:00+00:00 | California |
+| 1975 | Dodge | Coronet Brougham 2-Door Hardtop | $3,700 | 2026-12-28T19:44:00+00:00 | Kentucky |
 | 2015 | Porsche | 911 GT3 | $123,991 | 2026-12-28T19:45:00+00:00 | Florida |
 | 2018 | Land Rover | Range Rover Supercharged | $22,500 | 2026-12-28T19:46:00+00:00 | California |
-| 1957 | Dodge | W200 Power Wagon V8 4&#215;4 4-Speed | $6,777 | 2026-12-28T19:47:00+00:00 | Colorado |
+| 1957 | Dodge | W200 Power Wagon V8 4&#215;4 4-Speed | $7,500 | 2026-12-28T19:47:00+00:00 | Colorado |
 | 2016 | Porsche | Panamera GTS | $25,252 | 2026-12-28T19:48:00+00:00 | Oregon |
 | 1988 | Toyota Land | Cruiser FJ62 | $6,000 | 2026-12-28T19:49:00+00:00 | Florida |
 | 1972 | Lotus | Europa S2 Project | $5,500 | 2026-12-28T19:50:00+00:00 | California |
-| 2025 | Chevrolet | Corvette E-Ray Convertible 3LZ | $81,000 | 2026-12-28T19:51:00+00:00 | Wisconsin |
+| 2025 | Chevrolet | Corvette E-Ray Convertible 3LZ | $81,500 | 2026-12-28T19:51:00+00:00 | Wisconsin |
 | 2011 | Porsche | 911 Carrera S Cabriolet 6-Speed | $51,555 | 2026-12-28T19:52:00+00:00 | California |
 | 1971 | Volkswagen | Karmann Ghia Convertible | $19,000 | 2026-12-28T19:53:00+00:00 | Arizona |
 | 1998 | Jaguar | XK8 Convertible | $5,000 | 2026-12-28T19:55:00+00:00 | Texas |
 | 2015 | Honda | CBR1000RR Repsol Edition | $12,000 | 2026-12-28T19:56:00+00:00 | Colorado |
-| 2016 | Porsche | 911 Carrera 4 GTS Cabriolet 7-Speed | $69,411 | 2026-12-28T19:57:00+00:00 | New Jersey |
+| 2016 | Porsche | 911 Carrera 4 GTS Cabriolet 7-Speed | $70,500 | 2026-12-28T19:57:00+00:00 | New Jersey |
 | 2026 | Chevrolet | Corvette ZR1 Convertible 3LZ | $190,000 | 2026-12-28T19:58:00+00:00 | New Jersey |
-| 1967 | Porsche | 912 Coupe 5-Speed | $13,100 | 2026-12-28T19:59:00+00:00 | New Jersey |
-| 1985 | Porsche | 911 Carrera Cabriolet | $25,000 | 2026-12-28T20:01:00+00:00 | Florida |
+| 1967 | Porsche | 912 Coupe 5-Speed | $14,000 | 2026-12-28T19:59:00+00:00 | New Jersey |
+| 1985 | Porsche | 911 Carrera Cabriolet | $28,000 | 2026-12-28T20:01:00+00:00 | Florida |
 | 2001 | Mercedes-Benz | E320 Sedan | $15,151 | 2026-12-28T20:02:00+00:00 | North Carolina |
-| 2015 | Mercedes-Benz | E350 4MATIC Wagon | $12,000 | 2026-12-28T20:03:00+00:00 | New Jersey |
+| 2015 | Mercedes-Benz | E350 4MATIC Wagon | $12,250 | 2026-12-28T20:03:00+00:00 | New Jersey |
 | 2018 | Porsche | 911 Targa 4 GTS | $92,000 | 2026-12-28T20:04:00+00:00 | Missouri |
-| 2002 | Jaguar | XKR 100 Convertible | $10,250 | 2026-12-28T20:05:00+00:00 | Connecticut |
-| 1964 | BMW | R69S | $15,769 | 2026-12-28T20:06:00+00:00 | Ohio |
+| 2002 | Jaguar | XKR 100 Convertible | $10,800 | 2026-12-28T20:05:00+00:00 | Connecticut |
+| 1964 | BMW | R69S | $16,100 | 2026-12-28T20:06:00+00:00 | Ohio |
 | 2018 | Chevrolet | Camaro ZL1 Coupe 6-Speed | $60,500 | 2026-12-28T20:07:00+00:00 | Washington |
 | 2003 | Ford | Mustang SVT Cobra Convertible | $28,250 | 2026-12-28T20:08:00+00:00 | Nebraska |
 | 1968 | J.C. | Agajanian Aggie 98 Minibike | $850 | 2026-12-28T20:09:00+00:00 | Not found |
 | 2006 | Suzuki | GSX-R1000 | $6,300 | 2026-12-28T20:10:00+00:00 | Florida |
-| 1981 | Commuter | Vehicles Comuta-Car | $9,999 | 2026-12-28T20:11:00+00:00 | Ohio |
-| 2023 | Porsche | 718 Spyder 000 Package 6-Speed | $168,000 | 2026-12-28T20:12:00+00:00 | Florida |
+| 1981 | Commuter | Vehicles Comuta-Car | $12,472 | 2026-12-28T20:11:00+00:00 | Ohio |
+| 2023 | Porsche | 718 Spyder 000 Package 6-Speed | $179,311 | 2026-12-28T20:12:00+00:00 | Florida |
 | 2024 | Bentley | Flying Spur V8 Edition 8 | $150,000 | 2026-12-28T20:13:00+00:00 | Not found |
 | 1985 | GMC | C1500 Sierra Classic | $12,000 | 2026-12-28T20:14:00+00:00 | Missouri |
 | 2005 | Saab | 9-3 Aero Convertible 5-Speed | $5,100 | 2026-12-28T20:15:00+00:00 | New York |
-| 1968 | Ford | Mustang Speedster 5-Speed | $14,250 | 2026-12-28T20:16:00+00:00 | Texas |
-| 1958 | Edsel | Villager Wagon | $14,250 | 2026-12-28T20:17:00+00:00 | Missouri |
-| 2002 | Mercedes-Benz | CLK430 Cabriolet | $2,430 | 2026-12-28T20:18:00+00:00 | Pennsylvania |
+| 1968 | Ford | Mustang Speedster 5-Speed | $16,000 | 2026-12-28T20:16:00+00:00 | Texas |
+| 1958 | Edsel | Villager Wagon | $14,669 | 2026-12-28T20:17:00+00:00 | Missouri |
+| 2002 | Mercedes-Benz | CLK430 Cabriolet | $2,750 | 2026-12-28T20:18:00+00:00 | Pennsylvania |
 | 2014 | Porsche | Boxster 6-Speed | $27,250 | 2026-12-28T20:20:00+00:00 | Arizona |
-| 2008 | Dodge | Sprinter Passenger Van | $6,000 | 2026-12-28T20:21:00+00:00 | California |
+| 2008 | Dodge | Sprinter Passenger Van | $6,700 | 2026-12-28T20:21:00+00:00 | California |
 | 2004 | Lexus | LS430 Ultra Luxury Package | $11,000 | 2026-12-28T20:22:00+00:00 | Oregon |
 | 2000 | Land Rover | Defender 110 Td5 Station Wagon 5-Speed | $48,000 | 2026-12-28T20:23:00+00:00 | Pennsylvania |
-| 1987 | Honda | ATC 250ES Big Red | $4,200 | 2026-12-28T20:24:00+00:00 | Not found |
-| 2022 | Acura | NSX Type S | $222,222 | 2026-12-28T20:25:00+00:00 | North Carolina |
+| 1987 | Honda | ATC 250ES Big Red | $4,300 | 2026-12-28T20:24:00+00:00 | Not found |
+| 2022 | Acura | NSX Type S | $224,000 | 2026-12-28T20:25:00+00:00 | North Carolina |
 | 1989 | Mercedes-Benz | 560SEC | $24,750 | 2026-12-28T20:26:00+00:00 | Pennsylvania |
 | 1971 | Chevrolet | C10 Custom Deluxe Pickup | $22,000 | 2026-12-28T20:27:00+00:00 | Idaho |
-| 1971 | Ford | Bronco Sport 302 3-Speed | $45,000 | 2026-12-28T20:28:00+00:00 | Idaho |
+| 1971 | Ford | Bronco Sport 302 3-Speed | $45,500 | 2026-12-28T20:28:00+00:00 | Idaho |
 | 2007 | Toyota Land | Cruiser UZJ100 | $21,250 | 2026-12-28T20:29:00+00:00 | California |
-| 2006 | Mercedes-Benz | SL55 AMG | $18,000 | 2026-12-28T20:29:00+00:00 | Washington |
-| 2026 | Chevrolet | Corvette Stingray Coupe 2LT | $60,000 | 2026-12-28T20:30:00+00:00 | Montana |
+| 2006 | Mercedes-Benz | SL55 AMG | $18,300 | 2026-12-28T20:29:00+00:00 | Washington |
+| 2026 | Chevrolet | Corvette Stingray Coupe 2LT | $62,000 | 2026-12-28T20:30:00+00:00 | Montana |
 | 2019 | GMC | Yukon Denali 4×4 Callaway SC560 | $25,000 | 2026-12-28T20:31:00+00:00 | Oklahoma |
-| 2006 | Toyota | Sequoia Limited 4&#215;4 | $2,700 | 2026-12-28T20:32:00+00:00 | New York |
-| 2009 | Mercedes-Benz | SL550 | $6,200 | 2026-12-28T20:33:00+00:00 | Utah |
-| 1963 | Porsche | 356B Coupe | $40,000 | 2026-12-28T20:34:00+00:00 | Minnesota |
-| 2003 | Mercedes-Benz | SLK320 | $6,000 | 2026-12-28T20:35:00+00:00 | Texas |
-| 2018 | Mercedes-AMG | GT C | $55,000 | 2026-12-28T20:35:00+00:00 | Alabama |
-| 2017 | Jaguar | F-Type S Convertible | $21,850 | 2026-12-28T20:36:00+00:00 | New York |
+| 2006 | Toyota | Sequoia Limited 4&#215;4 | $4,100 | 2026-12-28T20:32:00+00:00 | New York |
+| 2009 | Mercedes-Benz | SL550 | $8,100 | 2026-12-28T20:33:00+00:00 | Utah |
+| 1963 | Porsche | 356B Coupe | $63,356 | 2026-12-28T20:34:00+00:00 | Minnesota |
+| 2003 | Mercedes-Benz | SLK320 | $7,000 | 2026-12-28T20:35:00+00:00 | Texas |
+| 2018 | Mercedes-AMG | GT C | $63,000 | 2026-12-28T20:35:00+00:00 | Alabama |
+| 2017 | Jaguar | F-Type S Convertible | $28,000 | 2026-12-28T20:36:00+00:00 | New York |
 | 2004 | Chevrolet | Corvette Z06 | $24,000 | 2026-12-28T20:37:00+00:00 | New Hampshire |
-| 2018 | Dodge | Demon Crate | $1,100 | 2026-12-28T20:38:00+00:00 | Not found |
-| 2009 | BMW | M3 Coupe | $16,964 | 2026-12-28T20:39:00+00:00 | Minnesota |
-| 1967 | Pontiac | GTO Hardtop Coupe | $17,250 | 2026-12-28T20:39:00+00:00 | Colorado |
+| 2018 | Dodge | Demon Crate | $1,500 | 2026-12-28T20:38:00+00:00 | Not found |
+| 2009 | BMW | M3 Coupe | $22,500 | 2026-12-28T20:39:00+00:00 | Minnesota |
+| 1967 | Pontiac | GTO Hardtop Coupe | $18,000 | 2026-12-28T20:39:00+00:00 | Colorado |
 | 2022 | Ram | 2500 Tradesman Crew Cab Cummins 4×4 | $42,500 | 2026-12-28T20:40:00+00:00 | Arizona |
-| 2016 | Cadillac | Escalade ESV Luxury Limoland Limousine Conversion | $17,000 | 2026-12-28T20:41:00+00:00 | New Hampshire |
+| 2016 | Cadillac | Escalade ESV Luxury Limoland Limousine Conversion | $18,000 | 2026-12-28T20:41:00+00:00 | New Hampshire |
 | 1966 | Datsun | Sunny 1000 Deluxe Two-Door Sedan 3-Speed | $3,000 | 2026-12-28T20:42:00+00:00 | Hawaii |
-| 1991 | Land Rover | Defender 90 200Tdi 5-Speed | $7,918 | 2026-12-28T20:43:00+00:00 | Florida |
-| 1995 | Land Rover | Range Rover County Classic SWB | $7,900 | 2026-12-28T20:44:00+00:00 | Missouri |
+| 1991 | Land Rover | Defender 90 200Tdi 5-Speed | $8,316 | 2026-12-28T20:43:00+00:00 | Florida |
+| 1995 | Land Rover | Range Rover County Classic SWB | $8,500 | 2026-12-28T20:44:00+00:00 | Missouri |
 | 2003 | Harley-Davidson | Road King Firefighter | $7,100 | 2026-12-28T20:45:00+00:00 | California |
-| 2020 | Bentley | Continental GT V8 Coupe | $60,500 | 2026-12-28T20:47:00+00:00 | Virginia |
-| 2019 | Ford | Mustang Roush Stage 3 Coupe 6-Speed | $36,000 | 2026-12-28T20:48:00+00:00 | Indiana |
+| 2020 | Bentley | Continental GT V8 Coupe | $61,500 | 2026-12-28T20:47:00+00:00 | Virginia |
+| 2019 | Ford | Mustang Roush Stage 3 Coupe 6-Speed | $36,500 | 2026-12-28T20:48:00+00:00 | Indiana |
 | 2005 | Ford | GT | $620,000 | 2026-12-29T18:00:00+00:00 | Arizona |
 | 1986 | Porsche | 911 Turbo Coupe | $103,000 | 2026-12-29T18:01:00+00:00 | Oregon |
-| 1983 | Pontiac | Firebird SE | $2,188 | 2026-12-29T18:02:00+00:00 | Colorado |
+| 1983 | Pontiac | Firebird SE | $3,333 | 2026-12-29T18:02:00+00:00 | Colorado |
 | 2007 | Ford | Mustang GT Roush Stage 3 Roadster 5-Speed | $20,000 | 2026-12-29T18:03:00+00:00 | New Jersey |
 | 1975 | Chevrolet | Corvette Coupe | $15,000 | 2026-12-29T18:04:00+00:00 | Indiana |
 | 2000 | Jeep | Wrangler Sport 4.0 | $3,300 | 2026-12-29T18:05:00+00:00 | New Jersey |
 | 1998 | Mercedes-Benz | SL500 | $6,200 | 2026-12-29T18:06:00+00:00 | Florida |
-| 2023 | Porsche | Cayenne Platinum Edition | $25,000 | 2026-12-29T18:07:00+00:00 | Illinois |
-| 1960 | Pontiac | Catalina Sport Sedan | $29,119 | 2026-12-29T18:08:00+00:00 | Pennsylvania |
+| 2023 | Porsche | Cayenne Platinum Edition | $25,250 | 2026-12-29T18:07:00+00:00 | Illinois |
+| 1960 | Pontiac | Catalina Sport Sedan | $30,000 | 2026-12-29T18:08:00+00:00 | Pennsylvania |
 | 1994 | Land Rover | Defender 90 NAS | $22,000 | 2026-12-29T18:09:00+00:00 | Texas |
 | 2023 | Ford | F-150 Super Snake SuperCrew 4&#215;4 | $75,000 | 2026-12-29T18:10:00+00:00 | California |
 | 2019 | Lincoln | Navigator L Reserve 4&#215;4 | $20,000 | 2026-12-29T18:11:00+00:00 | North Carolina |
@@ -159,36 +159,36 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2016 | Porsche | Boxster Spyder DeMan 4.5L 6-Speed | $91,000 | 2026-12-29T18:17:00+00:00 | Texas |
 | 2024 | Chevrolet | Corvette Z06 Convertible 3LZ | $75,000 | 2026-12-29T18:18:00+00:00 | Florida |
 | 1955 | Porsche | 356 Pre-A Speedster | $155,356 | 2026-12-29T18:23:00+00:00 | Florida |
-| 2026 | Porsche | 911 GT3 Touring 6-Speed | $330,000 | 2026-12-29T18:24:00+00:00 | New Jersey |
+| 2026 | Porsche | 911 GT3 Touring 6-Speed | $335,000 | 2026-12-29T18:24:00+00:00 | New Jersey |
 | 2013 | Land Rover | LR2 HSE Lux | $1,200 | 2026-12-29T18:25:00+00:00 | Virginia |
 | 1999 | Porsche | 911 Carrera Coupe 6-Speed | $54,500 | 2026-12-29T18:26:00+00:00 | New Jersey |
 | 1966 | Chevrolet | C10 Panel | $11,500 | 2026-12-29T18:27:00+00:00 | Illinois |
 | 2025 | Porsche | 911 Turbo S Cabriolet | $225,000 | 2026-12-29T18:28:00+00:00 | Montana |
 | 1991 | Rayton-Fissore | Magnum VIP V6 4&#215;4 5-Speed | $1,100,000 | 2026-12-29T18:29:00+00:00 | Not found |
-| 1992 | Honda | Civic SiR-S Hatchback 5-Speed | $12,250 | 2026-12-29T18:29:00+00:00 | Not found |
+| 1992 | Honda | Civic SiR-S Hatchback 5-Speed | $14,500 | 2026-12-29T18:29:00+00:00 | Not found |
 | 1961 | Fiat | 1200 Cabriolet | $3,500 | 2026-12-29T18:29:00+00:00 | Washington |
-| 1966 | Ford | Mustang Coupe 289 | $16,000 | 2026-12-29T18:30:00+00:00 | California |
+| 1966 | Ford | Mustang Coupe 289 | $16,500 | 2026-12-29T18:30:00+00:00 | California |
 | 2020 | Cadillac | CT6-V | $70,500 | 2026-12-29T18:31:00+00:00 | New Jersey |
-| 1980 | Porsche | 911SC Targa | $12,000 | 2026-12-29T18:32:00+00:00 | Texas |
+| 1980 | Porsche | 911SC Targa | $13,000 | 2026-12-29T18:32:00+00:00 | Texas |
 | 2002 | Dodge | Ram 2500HD SLT Quad Cab Cummins 5-Speed | $16,250 | 2026-12-29T18:33:00+00:00 | North Carolina |
 | 1999 | Ford | Mustang SVT Cobra Coupe | $10,000 | 2026-12-29T18:34:00+00:00 | Nebraska |
-| 1968 | Dodge | Coronet Hardtop | $9,000 | 2026-12-29T18:34:00+00:00 | Texas |
+| 1968 | Dodge | Coronet Hardtop | $9,100 | 2026-12-29T18:34:00+00:00 | Texas |
 | 1986 | Buick | Riviera | $1,500 | 2026-12-29T18:35:00+00:00 | Pennsylvania |
-| 2002 | BMW | 540i 6-Speed | $3,540 | 2026-12-29T18:36:00+00:00 | Texas |
+| 2002 | BMW | 540i 6-Speed | $3,640 | 2026-12-29T18:36:00+00:00 | Texas |
 | 1975 | Citroen | Dyane 4 | $5,000 | 2026-12-29T18:37:00+00:00 | Washington |
 | 2010 | Chevrolet | Camaro Coupe 2SS RS 6-Speed | $15,300 | 2026-12-29T18:38:00+00:00 | Montana |
-| 2006 | Lexus | LS430 | $10,786 | 2026-12-29T18:39:00+00:00 | Florida |
+| 2006 | Lexus | LS430 | $12,000 | 2026-12-29T18:39:00+00:00 | Florida |
 | 1927 | Chrysler | Series 60 Six Sedan | $4,000 | 2026-12-29T18:40:00+00:00 | California |
 | 2009 | Toyota | 4Runner Limited V8 4WD | $11,361 | 2026-12-29T18:41:00+00:00 | Indiana |
 | 1982 | Toyota Land | Cruiser FJ43 5-Speed by FJ Company | $25,000 | 2026-12-29T18:42:00+00:00 | Maine |
 | 2015 | Porsche | 911 GT3 | $90,000 | 2026-12-29T18:43:00+00:00 | New Hampshire |
 | 1954 | Ford | Crestline Sunliner | $7,500 | 2026-12-29T18:44:00+00:00 | Michigan |
 | 1994 | Mercedes-Benz | SL320 | $1,500 | 2026-12-29T18:45:00+00:00 | Texas |
-| 1951 | Studebaker | Commander Land Cruiser | $3,950 | 2026-12-29T18:46:00+00:00 | Oregon |
-| 2010 | Volkswagen | New Beetle Convertible Final Edition | $4,500 | 2026-12-29T18:47:00+00:00 | Florida |
+| 1951 | Studebaker | Commander Land Cruiser | $4,500 | 2026-12-29T18:46:00+00:00 | Oregon |
+| 2010 | Volkswagen | New Beetle Convertible Final Edition | $4,600 | 2026-12-29T18:47:00+00:00 | Florida |
 | 1996 | Ford | Bronco XLT | $2,900 | 2026-12-29T18:48:00+00:00 | Florida |
 | 1961 | Chevrolet | Impala Sport Coupe 4-Speed | $25,500 | 2026-12-29T18:49:00+00:00 | Pennsylvania |
-| 2007 | Lexus | LS460 L | $7,860 | 2026-12-29T18:50:00+00:00 | Oregon |
+| 2007 | Lexus | LS460 L | $8,000 | 2026-12-29T18:50:00+00:00 | Oregon |
 | 2002 | Ford | F-350 Super Duty Lariat Crew Cab Power Stroke 4×4 Dually | $32,000 | 2026-12-29T18:51:00+00:00 | Arizona |
 | 1995 | Jaguar | XJS 2+2 Convertible | $4,444 | 2026-12-29T18:52:00+00:00 | California |
 | 1970 | Mercedes-Benz | 280SL 4-Speed | $1,100,000 | 2026-12-29T18:53:00+00:00 | Not found |
@@ -196,7 +196,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1934 | Ford | Phaeton Hot Rod | $11,034 | 2026-12-29T18:55:00+00:00 | California |
 | 2016 | Jaguar | F-Type Project 7 | $145,000 | 2026-12-29T18:56:00+00:00 | Texas |
 | 1969 | Toyota Land | Cruiser FJ40 4-Speed | $8,300 | 2026-12-29T18:57:00+00:00 | California |
-| 1999 | Ferrari | 456M GT 6-Speed | $53,000 | 2026-12-29T18:58:00+00:00 | Connecticut |
+| 1999 | Ferrari | 456M GT 6-Speed | $65,000 | 2026-12-29T18:58:00+00:00 | Connecticut |
 | 1973 | Citroen | ID20F Break 5-Speed | $1,100,000 | 2026-12-29T19:00:00+00:00 | Not found |
 | 1979 | International | Harvester Scout II 4&#215;4 | $20,000 | 2026-12-29T19:01:00+00:00 | Florida |
 | 1991 | BMW | 318i Convertible 5-Speed | $6,250 | 2026-12-29T19:02:00+00:00 | Florida |
@@ -223,79 +223,79 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2002 | GMC | Sonoma SLS Crew Cab V6 4×4 | $7,100 | 2026-12-29T19:22:00+00:00 | Illinois |
 | 2024 | Alfa Romeo | Giulia Quadrifoglio | $65,000 | 2026-12-29T19:24:00+00:00 | Texas |
 | 2022 | Continental | Cargo 20′ Enclosed Trailer | $3,000 | 2026-12-29T19:25:00+00:00 | Florida |
-| 2003 | BMW | M3 Convertible | $4,100 | 2026-12-29T19:26:00+00:00 | Washington |
+| 2003 | BMW | M3 Convertible | $4,288 | 2026-12-29T19:26:00+00:00 | Washington |
 | 2008 | Volvo | XC90 3.2 | $5,500 | 2026-12-29T19:28:00+00:00 | California |
 | 1976 | Cadillac | Fleetwood Brougham d&#8217;Elegance | $6,900 | 2026-12-29T19:29:00+00:00 | Pennsylvania |
 | 1965 | Ford | Mustang Fastback w/Fuel-Injected 347 Stroker &#038; 5-Speed | $40,000 | 2026-12-29T19:30:00+00:00 | California |
 | 2024 | Porsche | 718 Boxster GTS 4.0 6-Speed | $86,000 | 2026-12-29T19:32:00+00:00 | Texas |
 | 1990 | Ford | Bronco II Eddie Bauer 4×4 | $4,600 | 2026-12-29T19:33:00+00:00 | North Carolina |
 | 1991 | Honda | CRX Si 5-Speed | $12,000 | 2026-12-29T19:34:00+00:00 | Pennsylvania |
-| 2004 | Dodge | Ram 3500 Laramie Quad Cab Cummins 4&#215;4 | $7,000 | 2026-12-29T19:35:00+00:00 | Nevada |
+| 2004 | Dodge | Ram 3500 Laramie Quad Cab Cummins 4&#215;4 | $9,000 | 2026-12-29T19:35:00+00:00 | Nevada |
 | 2008 | GMC | Yukon Denali AWD | $11,000 | 2026-12-29T19:36:00+00:00 | California |
-| 2004 | Porsche | 911 Carrera Cabriolet 6-Speed | $8,000 | 2026-12-29T19:37:00+00:00 | California |
+| 2004 | Porsche | 911 Carrera Cabriolet 6-Speed | $8,200 | 2026-12-29T19:37:00+00:00 | California |
 | 1955 | Chevrolet | Bel Air Two-Door Hardtop | $10,250 | 2026-12-29T19:38:00+00:00 | California |
-| 1950 | Chevrolet | 3600 5-Window Pickup 4-Speed | $2,750 | 2026-12-29T19:39:00+00:00 | California |
+| 1950 | Chevrolet | 3600 5-Window Pickup 4-Speed | $2,950 | 2026-12-29T19:39:00+00:00 | California |
 | 1965 | Buick | Riviera | $10,000 | 2026-12-29T19:40:00+00:00 | North Carolina |
 | 1995 | Jeep | Wrangler SE 4.0 5-Speed | $7,250 | 2026-12-29T19:41:00+00:00 | Texas |
 | 1995 | Chevrolet | K1500 Silverado Z71 4×4 | $20,250 | 2026-12-29T19:42:00+00:00 | Florida |
 | 2018 | Audi | SQ5 | $14,100 | 2026-12-29T19:43:00+00:00 | Florida |
 | 1972 | Ford | Bronco 302 3-Speed Project | $20,000 | 2026-12-29T19:44:00+00:00 | Alabama |
 | 2026 | Porsche | 911 Spirit 70 | $125,000 | 2026-12-29T19:45:00+00:00 | Oregon |
-| 1918 | Ford | Model T Roadster Pickup | $2,600 | 2026-12-29T19:47:00+00:00 | Illinois |
+| 1918 | Ford | Model T Roadster Pickup | $2,700 | 2026-12-29T19:47:00+00:00 | Illinois |
 | 2024 | Ford | F-250 Super Duty Crew Cab Platinum 4×4 | $65,000 | 2026-12-29T19:48:00+00:00 | Illinois |
 | 1992 | Mercedes-Benz | 600SEL | $18,000 | 2026-12-29T19:49:00+00:00 | Virginia |
-| 1974 | BMW | 2002 4-Speed | $7,500 | 2026-12-29T19:50:00+00:00 | California |
-| 2016 | Bentley | Continental GT V8 S Convertible | $22,750 | 2026-12-29T19:51:00+00:00 | Texas |
+| 1974 | BMW | 2002 4-Speed | $7,800 | 2026-12-29T19:50:00+00:00 | California |
+| 2016 | Bentley | Continental GT V8 S Convertible | $24,000 | 2026-12-29T19:51:00+00:00 | Texas |
 | 2012 | Land Rover | Range Rover Supercharged | $8,000 | 2026-12-29T19:52:00+00:00 | California |
 | 2009 | Pontiac | Solstice GXP Coupe | $12,500 | 2026-12-29T19:53:00+00:00 | Pennsylvania |
 | 2008 | Bentley | Continental GTC | $17,000 | 2026-12-29T19:54:00+00:00 | Michigan |
 | 2021 | Mercedes-Benz | GLS580 4MATIC | $34,444 | 2026-12-29T19:55:00+00:00 | Illinois |
-| 2006 | Porsche | 911 Carrera S Cabriolet 6-Speed | $30,000 | 2026-12-29T19:55:00+00:00 | Arizona |
+| 2006 | Porsche | 911 Carrera S Cabriolet 6-Speed | $30,911 | 2026-12-29T19:55:00+00:00 | Arizona |
 | 1969 | Lotus | Europa S2 Project | $550 | 2026-12-29T19:56:00+00:00 | Massachusetts |
 | 2016 | Porsche | Cayenne Diesel | $12,500 | 2026-12-29T19:57:00+00:00 | Montana |
 | 1971 | Pontiac | GTO 400 Convertible 4-Speed | $29,500 | 2026-12-29T19:58:00+00:00 | California |
 | 2018 | Mercedes-AMG | SL63 | $56,789 | 2026-12-29T19:59:00+00:00 | Illinois |
 | 1993 | Dodge | Power Ram W250 4×4 Cummins Club Cab 6-Speed | $27,343 | 2026-12-29T20:00:00+00:00 | Colorado |
 | 1952 | Singer | SM Roadster 4AD w/Parts Car | $4,000 | 2026-12-29T20:02:00+00:00 | Florida |
-| 1999 | Mercedes-Benz | SL500 | $4,200 | 2026-12-29T20:03:00+00:00 | Texas |
-| 2018 | Mercedes-AMG | GT R | $146,000 | 2026-12-29T20:04:00+00:00 | California |
+| 1999 | Mercedes-Benz | SL500 | $6,001 | 2026-12-29T20:03:00+00:00 | Texas |
+| 2018 | Mercedes-AMG | GT R | $151,069 | 2026-12-29T20:04:00+00:00 | California |
 | 1989 | Porsche | 911 Carrera Coupe G50 | $85,500 | 2026-12-29T20:05:00+00:00 | California |
 | 1987 | Porsche | 944 5-Speed | $6,000 | 2026-12-29T20:07:00+00:00 | New York |
 | 1974 | Volkswagen | Karmann Ghia Coupe | $3,000 | 2026-12-29T20:09:00+00:00 | California |
 | 1969 | Oldsmobile | Delta 88 Convertible | $6,800 | 2026-12-29T20:10:00+00:00 | New Jersey |
-| 2024 | Porsche | 911 Carrera Coupe | $67,500 | 2026-12-29T20:11:00+00:00 | Pennsylvania |
+| 2024 | Porsche | 911 Carrera Coupe | $77,777 | 2026-12-29T20:11:00+00:00 | Pennsylvania |
 | 1971 | Chevrolet | K5 Blazer 4&#215;4 | $57,000 | 2026-12-29T20:12:00+00:00 | Florida |
-| 1989 | Mercedes-Benz | 560SL | $13,500 | 2026-12-29T20:13:00+00:00 | Arizona |
+| 1989 | Mercedes-Benz | 560SL | $14,250 | 2026-12-29T20:13:00+00:00 | Arizona |
 | 2008 | Ferrari | 599 GTB Fiorano | $200,000 | 2026-12-29T20:14:00+00:00 | Montana |
 | 2023 | Audi | SQ8 Prestige | $44,444 | 2026-12-29T20:15:00+00:00 | Colorado |
-| 1997 | Porsche | Boxster 5-Speed | $2,600 | 2026-12-29T20:16:00+00:00 | New York |
+| 1997 | Porsche | Boxster 5-Speed | $3,000 | 2026-12-29T20:16:00+00:00 | New York |
 | 1994 | Ford | F-250 HD XLT 7.5L 4×4 | $16,500 | 2026-12-29T20:17:00+00:00 | Nevada |
 | 1941 | Packard | Super Eight One-Sixty Deluxe Convertible Coupe | $33,000 | 2026-12-29T20:18:00+00:00 | Oregon |
-| 2011 | BMW | 335i Convertible 6-Speed | $10,250 | 2026-12-29T20:19:00+00:00 | Oregon |
+| 2011 | BMW | 335i Convertible 6-Speed | $10,500 | 2026-12-29T20:19:00+00:00 | Oregon |
 | 2000 | Honda | Civic Si | $27,777 | 2026-12-29T20:20:00+00:00 | Pennsylvania |
 | 2007 | Dynamax | DynaQuest 260 Motorhome | $17,750 | 2026-12-29T20:21:00+00:00 | Montana |
 | 2010 | Tesla | Roadster Sport R80 3.0 | $35,000 | 2026-12-29T20:22:00+00:00 | Florida |
-| 1978 | BMW | R80/7 | $3,750 | 2026-12-29T20:23:00+00:00 | Florida |
+| 1978 | BMW | R80/7 | $3,900 | 2026-12-29T20:23:00+00:00 | Florida |
 | 1994 | Ferrari | 348 Spider | $84,000 | 2026-12-29T20:24:00+00:00 | Michigan |
 | 1967 | Ford | Mustang Fastback 5-Speed | $36,250 | 2026-12-29T20:25:00+00:00 | Oklahoma |
 | 1989 | GMC | V1500 Suburban SLE 4×4 | $14,000 | 2026-12-29T20:26:00+00:00 | Oregon |
 | 2024 | Midwest | Automotive Designs Luxe Cruiser | $32,500 | 2026-12-29T20:27:00+00:00 | Florida |
 | 1995 | Nissan | Skyline GT-R V-Spec NISMO R1-Specification 5-Speed | $60,888 | 2026-12-30T18:00:00+00:00 | Not found |
 | 2018 | MTT | 420RR | $100,000 | 2026-12-30T18:05:00+00:00 | Florida |
-| 1967 | Shelby | Mustang GT500 Fastback | $120,000 | 2026-12-30T18:10:00+00:00 | Idaho |
-| 2024 | Porsche | 911 Turbo S Coupe | $65,000 | 2026-12-30T18:11:00+00:00 | Florida |
-| 2023 | Nissan | GT-R Premium | $51,535 | 2026-12-30T18:12:00+00:00 | Arkansas |
+| 1967 | Shelby | Mustang GT500 Fastback | $125,000 | 2026-12-30T18:10:00+00:00 | Idaho |
+| 2024 | Porsche | 911 Turbo S Coupe | $80,000 | 2026-12-30T18:11:00+00:00 | Florida |
+| 2023 | Nissan | GT-R Premium | $52,035 | 2026-12-30T18:12:00+00:00 | Arkansas |
 | 1967 | Chevrolet | Chevelle Malibu Convertible 4-Speed | $23,000 | 2026-12-30T18:13:00+00:00 | Florida |
-| 1986 | Pontiac | Firebird Trans Am WS6 | $11,250 | 2026-12-30T18:14:00+00:00 | South Dakota |
+| 1986 | Pontiac | Firebird Trans Am WS6 | $11,777 | 2026-12-30T18:14:00+00:00 | South Dakota |
 | 1997 | Land Rover | Defender 90 NAS | $45,000 | 2026-12-30T18:15:00+00:00 | Louisiana |
 | 1965 | Ford | Mustang Fastback | $60,000 | 2026-12-30T18:16:00+00:00 | Texas |
-| 1984 | Mercedes-Benz | 280SL 5-Speed | $8,500 | 2026-12-30T18:17:00+00:00 | New Jersey |
+| 1984 | Mercedes-Benz | 280SL 5-Speed | $8,600 | 2026-12-30T18:17:00+00:00 | New Jersey |
 | 1999 | Mercedes-Benz | SL500 | $11,000 | 2026-12-30T18:18:00+00:00 | California |
 | 1969 | Chevrolet | C10 Pickup | $25,000 | 2026-12-30T18:19:00+00:00 | Delaware |
 | 2007 | Volkswagen | New Beetle Convertible 2.5 | $1,600 | 2026-12-30T18:20:00+00:00 | Iowa |
 | 1994 | Jaguar | XJS 2+2 Convertible | $3,700 | 2026-12-30T18:21:00+00:00 | Nevada |
 | 2012 | Mercedes-Benz | Sprinter 2500 Executive Coach | $10,000 | 2026-12-30T18:22:00+00:00 | Georgia |
-| 1953 | Chevrolet | 3100 Pickup w/8-Stack EFI | $58,000 | 2026-12-30T18:23:00+00:00 | Florida |
+| 1953 | Chevrolet | 3100 Pickup w/8-Stack EFI | $62,000 | 2026-12-30T18:23:00+00:00 | Florida |
 | 1999 | Ford | F-250 Super Duty XLT SuperCab Power Stroke 4&#215;4 | $6,000 | 2026-12-30T18:24:00+00:00 | Florida |
 | 1965 | Oldsmobile | 442 Convertible 4-Speed | $9,600 | 2026-12-30T18:25:00+00:00 | Virginia |
 | 1988 | Jaguar | XJ6 Vanden Plas | $2,888 | 2026-12-30T18:26:00+00:00 | California |
@@ -305,7 +305,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1991 | Ferrari | Mondial T Cabriolet 5-Speed | $25,000 | 2026-12-30T18:30:00+00:00 | Florida |
 | 1970 | Honda | CT70 Trail | $2,500 | 2026-12-30T18:31:00+00:00 | Not found |
 | 2007 | BMW | 335i Convertible | $5,700 | 2026-12-30T18:32:00+00:00 | Ohio |
-| 2010 | BMW | 750Li xDrive | $3,250 | 2026-12-30T18:33:00+00:00 | Not found |
+| 2010 | BMW | 750Li xDrive | $3,351 | 2026-12-30T18:33:00+00:00 | Not found |
 | 1992 | BMW | 850i | $2,200 | 2026-12-30T18:34:00+00:00 | California |
 | 2003 | Mitsubishi | Lancer Evolution VIII | $15,964 | 2026-12-30T18:35:00+00:00 | New Hampshire |
 | 1974 | DeTomaso | Pantera L | $52,000 | 2026-12-30T18:37:00+00:00 | Arizona |
@@ -313,20 +313,20 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2012 | Porsche | Cayenne Turbo | $15,000 | 2026-12-30T18:39:00+00:00 | Montana |
 | 1970 | Volkswagen | Beetle | $6,100 | 2026-12-30T18:40:00+00:00 | California |
 | 2021 | Toyota Land | Cruiser URJ200 Heritage Edition | $109,000 | 2026-12-30T18:41:00+00:00 | New York |
-| 1995 | Nissan | 300ZX Twin Turbo 5-Speed | $30,845 | 2026-12-30T18:42:00+00:00 | Virginia |
+| 1995 | Nissan | 300ZX Twin Turbo 5-Speed | $32,100 | 2026-12-30T18:42:00+00:00 | Virginia |
 | 2002 | Ford | Thunderbird | $5,500 | 2026-12-30T18:44:00+00:00 | Florida |
 | 2025 | Ford | F-250 Super Duty XLT Power Stroke 4×4 | $51,013 | 2026-12-30T18:45:00+00:00 | Florida |
 | 1996 | Porsche | 911 Turbo | $170,000 | 2026-12-30T18:45:00+00:00 | Arizona |
 | 1980 | Pontiac | Firebird Turbo Trans Am | $3,209 | 2026-12-30T18:46:00+00:00 | Texas |
 | 2003 | Ferrari | 360 Modena 6-Speed Conversion | $52,500 | 2026-12-30T18:47:00+00:00 | Arizona |
-| 1964 | Ford | Thunderbird Convertible | $9,000 | 2026-12-30T18:48:00+00:00 | Delaware |
+| 1964 | Ford | Thunderbird Convertible | $9,100 | 2026-12-30T18:48:00+00:00 | Delaware |
 | 1993 | Chevrolet | Corvette Coupe 40th Anniversary | $17,911 | 2026-12-30T18:49:00+00:00 | Illinois |
 | 1957 | Mercedes-Benz | 190SL | $60,000 | 2026-12-30T18:50:00+00:00 | Oregon |
 | 1967 | GMC | C1500 Standard Fenderside V6 3-Speed | $9,200 | 2026-12-30T18:51:00+00:00 | Illinois |
 | 2023 | Chevrolet | Corvette Stingray Convertible 3LT Z51 | $52,000 | 2026-12-30T18:51:00+00:00 | Arizona |
 | 1995 | Honda | EZ90 Cub | $5,000 | 2026-12-30T18:52:00+00:00 | Oregon |
 | 2007 | Bentley | Continental Flying Spur | $10,750 | 2026-12-30T18:53:00+00:00 | New Jersey |
-| 2012 | Audi | R8 Spyder 6-Speed | $50,000 | 2026-12-30T18:54:00+00:00 | Alaska |
+| 2012 | Audi | R8 Spyder 6-Speed | $55,000 | 2026-12-30T18:54:00+00:00 | Alaska |
 | 2011 | BMW | X5 xDrive35d | $7,000 | 2026-12-30T18:55:00+00:00 | Montana |
 | 2014 | Mercedes-Benz | E350 Cabriolet | $4,500 | 2026-12-30T18:56:00+00:00 | Florida |
 | 1960 | Austin-Healey | Bugeye Sprite | $8,900 | 2026-12-30T18:57:00+00:00 | California |
@@ -354,20 +354,20 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1950 | Ford | F-2 Pickup V8 | $8,000 | 2026-12-30T19:21:00+00:00 | Tennessee |
 | 2025 | Winnebago | Revel Sport 4×4 | $51,000 | 2026-12-30T19:23:00+00:00 | South Carolina |
 | 2015 | Porsche | Cayenne Diesel | $20,015 | 2026-12-30T19:24:00+00:00 | Florida |
-| 2017 | Thor | Motor Coach Compass 23TR | $10,000 | 2026-12-30T19:25:00+00:00 | Texas |
-| 1995 | Land Rover | Range Rover County Classic LWB | $6,950 | 2026-12-30T19:26:00+00:00 | New Jersey |
+| 2017 | Thor | Motor Coach Compass 23TR | $15,000 | 2026-12-30T19:25:00+00:00 | Texas |
+| 1995 | Land Rover | Range Rover County Classic LWB | $7,500 | 2026-12-30T19:26:00+00:00 | New Jersey |
 | 1998 | Toyota | Tacoma XtraCab V6 4×4 5-Speed | $2,200 | 2026-12-30T19:27:00+00:00 | California |
 | 2019 | Mercedes-Benz | E450 4MATIC Wagon | $38,000 | 2026-12-30T19:30:00+00:00 | California |
 | 2005 | Chrysler | PT Cruiser Convertible GT | $3,100 | 2026-12-30T19:31:00+00:00 | New Jersey |
 | 1969 | Shelby | Mustang GT500 Fastback | $75,000 | 2026-12-30T19:32:00+00:00 | Idaho |
-| 2019 | Porsche | Cayenne S | $1,000 | 2026-12-30T19:33:00+00:00 | Oklahoma |
-| 1966 | Ford | Mustang Retractable Hardtop 289 | $25,250 | 2026-12-30T19:34:00+00:00 | Montana |
-| 2023 | Fisker | Ocean One Launch Edition | $6,650 | 2026-12-30T19:35:00+00:00 | California |
+| 2019 | Porsche | Cayenne S | $2,000 | 2026-12-30T19:33:00+00:00 | Oklahoma |
+| 1966 | Ford | Mustang Retractable Hardtop 289 | $27,500 | 2026-12-30T19:34:00+00:00 | Montana |
+| 2023 | Fisker | Ocean One Launch Edition | $6,800 | 2026-12-30T19:35:00+00:00 | California |
 | 1977 | Ford | Econoline 150 Van | $9,000 | 2026-12-30T19:36:00+00:00 | Florida |
 | 2016 | Ford | F-150 Regular Cab SVT Lightning Tribute | $7,500 | 2026-12-30T19:37:00+00:00 | Illinois |
 | 2005 | Bentley | Continental GT | $21,000 | 2026-12-30T19:39:00+00:00 | Pennsylvania |
 | 1996 | Ford | F-350 XLT Crew Cab 4&#215;4 6-Speed | $9,200 | 2026-12-30T19:41:00+00:00 | Oregon |
-| 2023 | Porsche | 718 Cayman GT4 RS Weissach | $161,964 | 2026-12-30T19:42:00+00:00 | Texas |
+| 2023 | Porsche | 718 Cayman GT4 RS Weissach | $163,000 | 2026-12-30T19:42:00+00:00 | Texas |
 | 1964 | Chevrolet | Corvette Convertible 5-Speed | $41,000 | 2026-12-30T19:43:00+00:00 | Maryland |
 | 1991 | Porsche | 911 Carrera 2 Coupe 5-Speed | $1,100,000 | 2026-12-30T19:44:00+00:00 | Not found |
 | 2004 | Ducati | Monster S4R | $4,567 | 2026-12-30T19:45:00+00:00 | Michigan |
@@ -378,7 +378,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2011 | Vespa | LXV 150 i.e. | $3,700 | 2026-12-30T19:53:00+00:00 | Texas |
 | 1985 | Ferrari | 308 GTS Quattrovalvole | $40,000 | 2026-12-30T19:53:00+00:00 | New York |
 | 1991 | Mercedes-Benz | 300CE Coupe | $4,500 | 2026-12-30T19:54:00+00:00 | Washington |
-| 2004 | Dodge | Ram 1500 SLT Rumble Bee | $27,750 | 2026-12-30T19:55:00+00:00 | Michigan |
+| 2004 | Dodge | Ram 1500 SLT Rumble Bee | $30,000 | 2026-12-30T19:55:00+00:00 | Michigan |
 | 1993 | Volkswagen | EuroVan GL 5-Speed | $3,250 | 2026-12-30T19:56:00+00:00 | California |
 | 2015 | BMW | 328d xDrive Sedan | $4,567 | 2026-12-30T19:57:00+00:00 | Ohio |
 | 2014 | Audi | Q5 TDI Premium Plus | $2,014 | 2026-12-30T19:58:00+00:00 | Florida |
@@ -392,11 +392,11 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1993 | Volkswagen | Corrado SLC VR6 5-Speed | $14,000 | 2026-12-30T20:06:00+00:00 | Ohio |
 | 1954 | Ford | Comète Monte-Carlo | $22,500 | 2026-12-30T20:07:00+00:00 | Nevada |
 | 2024 | Mercedes-AMG | G63 | $155,000 | 2026-12-30T20:08:00+00:00 | Montana |
-| 2001 | Ford | F-350 Super Duty Lariat SuperCab Power Stroke 4×4 Dually | $8,000 | 2026-12-30T20:09:00+00:00 | Ohio |
-| 1997 | Porsche | 911 Carrera S Coupe 6-Speed | $48,000 | 2026-12-30T20:10:00+00:00 | Montana |
-| 1987 | Chevrolet | Nova Sedan | $1,300 | 2026-12-30T20:11:00+00:00 | Maryland |
+| 2001 | Ford | F-350 Super Duty Lariat SuperCab Power Stroke 4×4 Dually | $9,000 | 2026-12-30T20:09:00+00:00 | Ohio |
+| 1997 | Porsche | 911 Carrera S Coupe 6-Speed | $55,000 | 2026-12-30T20:10:00+00:00 | Montana |
+| 1987 | Chevrolet | Nova Sedan | $2,525 | 2026-12-30T20:11:00+00:00 | Maryland |
 | 2020 | Airstream | Atlas | $46,000 | 2026-12-30T20:13:00+00:00 | Florida |
-| 2001 | BMW | 330Ci Convertible | $3,700 | 2026-12-30T20:14:00+00:00 | Illinois |
+| 2001 | BMW | 330Ci Convertible | $6,000 | 2026-12-30T20:14:00+00:00 | Illinois |
 | 2001 | BMW | M Roadster S54 | $5,100 | 2026-12-30T20:15:00+00:00 | Maryland |
 | 2008 | Porsche | 911 GT2 | $477,000 | 2026-12-31T18:00:00+00:00 | Montana |
 | 1989 | Porsche | 911 Speedster | $70,000 | 2026-12-31T18:05:00+00:00 | Washington |
@@ -405,23 +405,23 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2009 | Ford | Mustang Shelby GT500 Convertible | $25,000 | 2026-12-31T18:12:00+00:00 | Florida |
 | 2007 | Porsche | 911 Turbo Coupe 6-Speed | $146,000 | 2026-12-31T18:13:00+00:00 | Connecticut |
 | 1987 | Mercedes-Benz | 560SL | $23,000 | 2026-12-31T18:14:00+00:00 | California |
-| 2015 | Alfa Romeo | 4C Spider | $41,000 | 2026-12-31T18:15:00+00:00 | California |
-| 2015 | Honda | CBR1000RR Repsol | $10,099 | 2026-12-31T18:16:00+00:00 | Michigan |
+| 2015 | Alfa Romeo | 4C Spider | $43,000 | 2026-12-31T18:15:00+00:00 | California |
+| 2015 | Honda | CBR1000RR Repsol | $10,500 | 2026-12-31T18:16:00+00:00 | Michigan |
 | 2014 | Porsche | Cayenne Diesel | $4,100 | 2026-12-31T18:17:00+00:00 | Not found |
 | 1995 | Ford | E-250 HD Club Wagon Chateau Sportsmobile Conversion Van 5.8 | $7,777 | 2026-12-31T18:18:00+00:00 | Maryland |
-| 1993 | Nissan | 300ZX Twin Turbo 5-Speed | $7,100 | 2026-12-31T18:19:00+00:00 | Texas |
+| 1993 | Nissan | 300ZX Twin Turbo 5-Speed | $7,500 | 2026-12-31T18:19:00+00:00 | Texas |
 | 1969 | Chevrolet | Corvette Convertible L71 427/435 4-Speed | $27,000 | 2026-12-31T18:20:00+00:00 | New Jersey |
-| 2013 | Mercedes-Benz | GL450 4MATIC | $5,000 | 2026-12-31T18:21:00+00:00 | Florida |
+| 2013 | Mercedes-Benz | GL450 4MATIC | $5,100 | 2026-12-31T18:21:00+00:00 | Florida |
 | 1971 | Triumph | TR6C Trophy 650 | $500 | 2026-12-31T18:22:00+00:00 | California |
 | 2011 | Ducati | Monster 796 | $3,001 | 2026-12-31T18:23:00+00:00 | Not found |
 | 1979 | Land Rover | 88 Series III Santana Diesel | $17,250 | 2026-12-31T18:24:00+00:00 | New York |
 | 1969 | Honda | CT70 Trail | $1,969 | 2026-12-31T18:25:00+00:00 | Not found |
-| 1981 | Porsche | 928 5-Speed | $17,500 | 2026-12-31T18:26:00+00:00 | California |
+| 1981 | Porsche | 928 5-Speed | $17,750 | 2026-12-31T18:26:00+00:00 | California |
 | 2010 | Mercedes-Benz | S550 4MATIC | $9,000 | 2026-12-31T18:27:00+00:00 | New York |
 | 2023 | Toyota | Tundra Limited CrewMax 4×4 | $20,000 | 2026-12-31T18:28:00+00:00 | Texas |
 | 1982 | Chevrolet | Corvette Collector Edition | $9,000 | 2026-12-31T18:29:00+00:00 | New York |
 | 1992 | Mercedes-Benz | 500SL | $3,000 | 2026-12-31T18:30:00+00:00 | Washington |
-| 1993 | Toyota Land | Cruiser FZJ80 VX | $7,000 | 2026-12-31T18:31:00+00:00 | New Mexico |
+| 1993 | Toyota Land | Cruiser FZJ80 VX | $10,000 | 2026-12-31T18:31:00+00:00 | New Mexico |
 | 1969 | Lincoln | Continental Mark III | $6,200 | 2026-12-31T18:32:00+00:00 | Nevada |
 | 2007 | Mini | Cooper S | $3,500 | 2026-12-31T18:33:00+00:00 | New Jersey |
 | 1996 | Toyota | RAV4 AWD 5-Speed | $3,388 | 2026-12-31T18:34:00+00:00 | South Carolina |
@@ -438,21 +438,21 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2006 | Ducati | Paul Smart 1000 Limited Edition | $42,523 | 2026-12-31T18:47:00+00:00 | Pennsylvania |
 | 2022 | Ducati | Streetfighter V4S | $11,500 | 2026-12-31T18:48:00+00:00 | Texas |
 | 2010 | Chevrolet | Camaro Coupe 2SS RS | $22,500 | 2026-12-31T18:48:00+00:00 | Georgia |
-| 2008 | Ford | F-550 Super Duty Lariat Super Cab Dually 4&#215;4 | $2,400 | 2026-12-31T18:49:00+00:00 | Not found |
+| 2008 | Ford | F-550 Super Duty Lariat Super Cab Dually 4&#215;4 | $2,500 | 2026-12-31T18:49:00+00:00 | Not found |
 | 1972 | Chevrolet | K5 Blazer CST 4&#215;4 | $70,500 | 2026-12-31T18:49:00+00:00 | Nebraska |
-| 1969 | Mercedes-Benz | 280SE Cabriolet 4-Speed | $15,251 | 2026-12-31T18:51:00+00:00 | California |
+| 1969 | Mercedes-Benz | 280SE Cabriolet 4-Speed | $16,253 | 2026-12-31T18:51:00+00:00 | California |
 | 2017 | Mercedes-AMG | G63 | $25,000 | 2026-12-31T18:52:00+00:00 | Florida |
 | 2005 | Mercedes-Benz | SL500 | $6,000 | 2026-12-31T18:53:00+00:00 | Montana |
 | 1997 | Porsche | 911 Carrera 4 Cabriolet 6-Speed | $41,993 | 2026-12-31T18:54:00+00:00 | California |
 | 2001 | Mercedes-Benz | CLK430 Cabriolet | $5,555 | 2026-12-31T18:55:00+00:00 | Florida |
 | 2021 | Mercedes-AMG | GLC43 Coupe | $14,551 | 2026-12-31T18:57:00+00:00 | Illinois |
 | 1953 | Morgan | Plus 4 | $5,200 | 2026-12-31T18:58:00+00:00 | Georgia |
-| 2014 | Audi | Q5 | $6,000 | 2026-12-31T18:59:00+00:00 | Pennsylvania |
-| 2015 | Jaguar | XJL Portfolio | $6,500 | 2026-12-31T19:01:00+00:00 | Georgia |
+| 2014 | Audi | Q5 | $6,200 | 2026-12-31T18:59:00+00:00 | Pennsylvania |
+| 2015 | Jaguar | XJL Portfolio | $9,000 | 2026-12-31T19:01:00+00:00 | Georgia |
 | 2001 | Panoz | Esperante | $15,000 | 2026-12-31T19:02:00+00:00 | Colorado |
 | 2008 | Ferrari | F430 Spider | $152,000 | 2026-12-31T19:04:00+00:00 | Montana |
 | 2003 | Lexus | GS300 | $7,777 | 2026-12-31T19:05:00+00:00 | Texas |
-| 1997 | Lexus | LX450 | $5,000 | 2026-12-31T19:06:00+00:00 | Kentucky |
+| 1997 | Lexus | LX450 | $8,500 | 2026-12-31T19:06:00+00:00 | Kentucky |
 | 1979 | Pontiac | Firebird Trans Am WS6 400 W72 4-Speed | $65,000 | 2026-12-31T19:07:00+00:00 | Georgia |
 | 1974 | Porsche | 914 5-Speed | $2,000 | 2026-12-31T19:08:00+00:00 | Iowa |
 | 1996 | Chevrolet | C1500 Silverado | $4,000 | 2026-12-31T19:09:00+00:00 | Illinois |
@@ -461,8 +461,8 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2012 | Mercedes-Benz | GLK350 | $3,600 | 2026-12-31T19:12:00+00:00 | Florida |
 | 2025 | Porsche | 911 Carrera T Cabriolet 6-Speed | $141,000 | 2026-12-31T19:12:00+00:00 | Idaho |
 | 1970 | Chevrolet | C10 CST Pickup | $27,000 | 2026-12-31T19:13:00+00:00 | California |
-| 2015 | Mercedes-Benz | G550 | $12,550 | 2026-12-31T19:13:00+00:00 | California |
-| 2013 | Ford | Flex Limited EcoBoost | $7,700 | 2026-12-31T19:14:00+00:00 | Texas |
+| 2015 | Mercedes-Benz | G550 | $13,550 | 2026-12-31T19:13:00+00:00 | California |
+| 2013 | Ford | Flex Limited EcoBoost | $12,000 | 2026-12-31T19:14:00+00:00 | Texas |
 | 1995 | Dodge | Ram 2500HD Laramie SLT Club Cab Cummins 5-Speed | $7,650 | 2026-12-31T19:15:00+00:00 | Florida |
 | 2020 | Mercedes-AMG | S63 Sedan 4MATIC | $40,063 | 2026-12-31T19:16:00+00:00 | Florida |
 | 2015 | Jaguar | F-Type S Convertible | $16,000 | 2026-12-31T19:18:00+00:00 | New Hampshire |
@@ -473,7 +473,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2015 | BMW | C 650 GT | $1,500 | 2026-12-31T19:23:00+00:00 | Mississippi |
 | 1928 | Ford | Model A Roadster Pickup | $21,000 | 2026-12-31T19:24:00+00:00 | Oregon |
 | 2014 | BMW | M5 Competition Package | $10,251 | 2026-12-31T19:27:00+00:00 | Colorado |
-| 2007 | Mercedes-Benz | SL550 | $6,600 | 2026-12-31T19:29:00+00:00 | Florida |
+| 2007 | Mercedes-Benz | SL550 | $6,900 | 2026-12-31T19:29:00+00:00 | Florida |
 | 1993 | Mercedes-Benz | 500E | $36,365 | 2026-12-31T19:31:00+00:00 | Texas |
 | 1981 | Mercedes-Benz | 280CE | $3,385 | 2026-12-31T19:33:00+00:00 | Florida |
 | 1966 | Chevrolet | Chevelle Malibu Sport Coupe | $8,000 | 2027-01-02T18:00:00+00:00 | California |
@@ -482,7 +482,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2025 | Land Rover | Range Rover Sport SV Edition Two | $75,000 | 2027-01-02T18:03:00+00:00 | California |
 | 1968 | Chevrolet | Camaro Coupe | $20,000 | 2027-01-02T18:04:00+00:00 | Washington |
 | 2008 | Pontiac | Solstice GXP SCCA T2 Champion Edition 5-Speed | $20,000 | 2027-01-02T18:05:00+00:00 | Delaware |
-| 2006 | Lexus | LS430 | $9,500 | 2027-01-02T18:06:00+00:00 | Oregon |
+| 2006 | Lexus | LS430 | $11,000 | 2027-01-02T18:06:00+00:00 | Oregon |
 | 2001 | Ferrari | 360 Spider | $50,000 | 2027-01-02T18:07:00+00:00 | Washington |
 | 1959 | Chevrolet | Apache Suburban Carryall | $12,500 | 2027-01-02T18:08:00+00:00 | New York |
 | 2011 | Porsche | 911 GT3 RS | $351,000 | 2027-01-02T18:13:00+00:00 | Montana |
@@ -493,7 +493,7 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1978 | Porsche | 928 5-Speed | $39,280 | 2027-01-02T18:22:00+00:00 | Texas |
 | 2005 | Lotus | Elise | $3,500 | 2027-01-02T18:23:00+00:00 | South Carolina |
 | 2007 | Dodge | Ram 2500 Power Wagon Quad Cab | $16,000 | 2027-01-02T18:24:00+00:00 | California |
-| 2017 | Porsche | 911 Carrera 4S Coupe | $31,000 | 2027-01-02T18:26:00+00:00 | Montana |
+| 2017 | Porsche | 911 Carrera 4S Coupe | $35,000 | 2027-01-02T18:26:00+00:00 | Montana |
 | 2023 | Cadillac | Escalade Sport 4WD | $30,000 | 2027-01-02T18:27:00+00:00 | Florida |
 | 1996 | Porsche | 911 Carrera Targa 6-Speed | $51,993 | 2027-01-02T18:28:00+00:00 | New York |
 | 2007 | Jaguar | S-Type R 4.2 | $3,800 | 2027-01-02T18:29:00+00:00 | Arizona |
@@ -506,8 +506,8 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 1971 | Yamaha | JT1 Mini Enduro 60 | $1,000 | 2027-01-02T18:36:00+00:00 | Not found |
 | 2000 | Land Rover | Discovery II SD | $8,500 | 2027-01-02T18:38:00+00:00 | California |
 | 2022 | Ford | Mustang Shelby GT500 Heritage Edition | $55,000 | 2027-01-02T18:39:00+00:00 | Oklahoma |
-| 1965 | Skat | Kitty w/Sidecar | $1,200 | 2027-01-02T18:40:00+00:00 | Not found |
-| 2008 | Ford | F-350 King Ranch Crew Cab Power Stroke 4&#215;4 | $4,800 | 2027-01-02T18:41:00+00:00 | Montana |
+| 1965 | Skat | Kitty w/Sidecar | $1,300 | 2027-01-02T18:40:00+00:00 | Not found |
+| 2008 | Ford | F-350 King Ranch Crew Cab Power Stroke 4&#215;4 | $5,000 | 2027-01-02T18:41:00+00:00 | Montana |
 | 2008 | Jaguar | XKR Convertible | $5,000 | 2027-01-02T18:42:00+00:00 | Missouri |
 | 2012 | Land Rover | Range Rover HSE Luxury | $20,000 | 2027-01-02T18:44:00+00:00 | Connecticut |
 | 1969 | Lincoln | Continental Mark III | $2,377 | 2027-01-02T18:44:00+00:00 | Arizona |
@@ -518,9 +518,9 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2013 | BMW | Alpina B7 xDrive LWB | $12,500 | 2027-01-02T18:50:00+00:00 | Florida |
 | 1988 | Ford | Mustang GT 5.0 Hatchback 5-Speed | $17,250 | 2027-01-02T18:51:00+00:00 | California |
 | 1977 | Mercedes-Benz | 450SL | $650 | 2027-01-03T18:01:00+00:00 | Massachusetts |
-| 1995 | BMW | 540i | $950 | 2027-01-03T18:02:00+00:00 | Vermont |
-| 1975 | Chevrolet | K5 Blazer 4&#215;4 | $15,000 | 2027-01-03T18:02:00+00:00 | Michigan |
-| 1967 | Chevrolet | Corvette Coupe 427 4-Speed | $65,000 | 2027-01-03T18:04:00+00:00 | Alaska |
+| 1995 | BMW | 540i | $1,500 | 2027-01-03T18:02:00+00:00 | Vermont |
+| 1975 | Chevrolet | K5 Blazer 4&#215;4 | $21,000 | 2027-01-03T18:02:00+00:00 | Michigan |
+| 1967 | Chevrolet | Corvette Coupe 427 4-Speed | $70,000 | 2027-01-03T18:04:00+00:00 | Alaska |
 | 1965 | Chrysler | 300L Hardtop | $3,500 | 2027-01-03T18:05:00+00:00 | California |
 | 2015 | Roadtrek | E-Trek | $27,000 | 2027-01-03T18:06:00+00:00 | California |
 | 2018 | BMW | i3s REx | $2,600 | 2027-01-03T18:07:00+00:00 | Florida |
@@ -528,17 +528,17 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2009 | Bentley | Continental GT Mulliner | $10,069 | 2027-01-03T18:09:00+00:00 | Texas |
 | 2012 | Land Rover | Range Rover HSE Luxury | $18,000 | 2027-01-03T18:10:00+00:00 | Pennsylvania |
 | 1957 | Chevrolet | 4100 Dually Flatbed 4-Speed | $3,600 | 2027-01-03T18:11:00+00:00 | New Jersey |
-| 2000 | Porsche | 911 Carrera 4 Cabriolet 6-Speed | $911 | 2027-01-03T18:12:00+00:00 | Montana |
-| 1995 | Land Rover | Defender 130 Hi-Cap 300Tdi 5-Speed | $4,800 | 2027-01-03T18:13:00+00:00 | New York |
-| 2014 | Jeep | Wrangler Sport | $1,100,000 | 2027-01-03T18:15:00+00:00 | Texas |
+| 2000 | Porsche | 911 Carrera 4 Cabriolet 6-Speed | $1,287 | 2027-01-03T18:12:00+00:00 | Montana |
+| 1995 | Land Rover | Defender 130 Hi-Cap 300Tdi 5-Speed | $9,999 | 2027-01-03T18:13:00+00:00 | New York |
+| 2014 | Jeep | Wrangler Sport | $3,500 | 2027-01-03T18:15:00+00:00 | Texas |
 | 2016 | Mercedes-Benz | SL550 Mille Miglia 417 Edition | $25,000 | 2027-01-03T18:16:00+00:00 | California |
-| 1991 | Honda | Prelude Si ALB | $2,200 | 2027-01-03T18:17:00+00:00 | Pennsylvania |
+| 1991 | Honda | Prelude Si ALB | $2,500 | 2027-01-03T18:17:00+00:00 | Pennsylvania |
 | 2013 | Mercedes-Benz | G550 | $44,444 | 2027-01-03T18:18:00+00:00 | Louisiana |
 | 2022 | Mercedes-Benz | S580 | $35,250 | 2027-01-03T18:19:00+00:00 | Florida |
 | 2002 | BMW | M5 | $13,539 | 2027-01-03T18:20:00+00:00 | South Carolina |
 | 2025 | BMW | M5 Touring | $85,000 | 2027-01-03T18:21:00+00:00 | California |
-| 1965 | Chevrolet | Biscayne Station Wagon 4-Speed | $7,100 | 2027-01-03T18:22:00+00:00 | California |
-| 2002 | BMW | M3 Convertible 6-Speed | $500 | 2027-01-03T18:23:00+00:00 | California |
+| 1965 | Chevrolet | Biscayne Station Wagon 4-Speed | $8,100 | 2027-01-03T18:22:00+00:00 | California |
+| 2002 | BMW | M3 Convertible 6-Speed | $2,000 | 2027-01-03T18:23:00+00:00 | California |
 | 1958 | Ford | Thunderbird Coupe | $16,500 | 2027-01-03T18:24:00+00:00 | Utah |
 | 2021 | Mercedes-AMG | GT Black Series | $370,000 | 2027-01-04T18:00:00+00:00 | Texas |
 | 2003 | Porsche | 911 Carrera Cabriolet 6-Speed | $30,000 | 2027-01-04T18:00:00+00:00 | Pennsylvania |
@@ -551,7 +551,17 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 | 2003 | Ferrari | 360 Spider | $40,000 | 2027-01-04T18:07:00+00:00 | Pennsylvania |
 | 2020 | Aston Martin | DB11 V8 Volante | $50,000 | 2027-01-04T18:08:00+00:00 | Pennsylvania |
 | 2011 | Audi | R8 V10 Spyder | $68,000 | 2027-01-04T18:09:00+00:00 | Pennsylvania |
-| 2019 | Curtiss | Warhawk | $10,000 | 2027-01-04T18:14:00+00:00 | Not found |
+| 2019 | Curtiss | Warhawk | $15,000 | 2027-01-04T18:14:00+00:00 | Not found |
+| 1997 | Porsche | 911 Carrera 4 Cabriolet 6-Speed | $49,993 | 2027-01-04T18:15:00+00:00 | South Carolina |
+| 1986 | Mercedes-Benz | 560SL | $1,250 | 2027-01-04T18:16:00+00:00 | Kentucky |
+| 1997 | Toyota Land | Cruiser FZJ80 40th Anniversary | $250 | 2027-01-04T18:17:00+00:00 | Wisconsin |
+| 2013 | Ford | Mustang Shelby GT350 Coupe 6-Speed | $5,000 | 2027-01-04T18:18:00+00:00 | Florida |
+| 2012 | Mercedes-Benz | GLK350 4MATIC | $1,100,000 | 2027-01-04T18:19:00+00:00 | California |
+| 2008 | Bentley | Continental GTC | $1,000 | 2027-01-04T18:20:00+00:00 | Arizona |
+| 2014 | Porsche | Cayenne Diesel | $30,000 | 2027-01-04T18:21:00+00:00 | Montana |
+| 1962 | Chevrolet | Bel Air 4-Door Sedan | $1,100,000 | 2027-01-04T18:22:00+00:00 | California |
+| 2006 | Mercedes-Benz | S430 | $0 | 2027-01-04T18:23:00+00:00 | Florida |
+| 2004 | Chevrolet | Silverado 1500 LT Z71 4×4 | $1,550 | 2027-01-04T18:24:00+00:00 | Michigan |
 | 2017 | Acura | NSX | $127,957 | 2027-01-05T18:00:00+00:00 | Pennsylvania |
 | 2013 | Ford | Mustang Shelby GT500 Coupe | $65,000 | 2027-01-05T18:01:00+00:00 | Pennsylvania |
 | 2017 | Volkswagen | #PinkBeetle | $20,000 | 2027-01-05T18:02:00+00:00 | Pennsylvania |
@@ -1110,6 +1120,16 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 - [22k-Mile 2020 Aston Martin DB11 V8 Volante](https://bringatrailer.com/listing/2020-aston-martin-db11-volante-6/)
 - [14k-Mile 2011 Audi R8 V10 Spyder](https://bringatrailer.com/listing/2011-audi-r8-spyder-73/)
 - [38-Mile 2019 Curtiss Warhawk](https://bringatrailer.com/listing/2019-curtiss-warhawk-2/)
+- [Original-Owner, 13k-Mile 1997 Porsche 911 Carrera 4 Cabriolet 6-Speed](https://bringatrailer.com/listing/1997-porsche-911-carrera-4-cabriolet-18/)
+- [1986 Mercedes-Benz 560SL](https://bringatrailer.com/listing/1986-mercedes-benz-560sl-460/)
+- [47k-Mile 1997 Toyota Land Cruiser FZJ80 40th Anniversary](https://bringatrailer.com/listing/1997-toyota-land-cruiser-fzj80-314/)
+- [1,600-Mile 2013 Ford Mustang Shelby GT350 Coupe 6-Speed](https://bringatrailer.com/listing/2013-ford-mustang-shelby-gt350-coupe/)
+- [50k-Mile 2012 Mercedes-Benz GLK350 4MATIC](https://bringatrailer.com/listing/2012-mercedes-benz-glk350-4matic-9/)
+- [36k-Mile 2008 Bentley Continental GTC](https://bringatrailer.com/listing/2008-bentley-continental-gtc-75/)
+- [Modified 2014 Porsche Cayenne Diesel](https://bringatrailer.com/listing/2014-porsche-cayenne-diesel-187/)
+- [Single-Family-Owned 1962 Chevrolet Bel Air 4-Door Sedan](https://bringatrailer.com/listing/1962-chevrolet-bel-air-26-2/)
+- [31k-Mile 2006 Mercedes-Benz S430](https://bringatrailer.com/listing/2006-mercedes-benz-s430-25/)
+- [2,900-Mile 2004 Chevrolet Silverado 1500 LT Z71 4×4](https://bringatrailer.com/listing/2004-chevrolet-silverado-1500-64/)
 - [11k-Mile 2017 Acura NSX](https://bringatrailer.com/listing/2017-acura-nsx-77/)
 - [250-Mile 2013 Ford Mustang Shelby GT500 Coupe](https://bringatrailer.com/listing/2013-ford-mustang-shelby-gt500-coupe-78-2/)
 - [796-Mile 2017 Volkswagen #PinkBeetle](https://bringatrailer.com/listing/2017-volkswagen-pinkbeetle/)
@@ -1124,12 +1144,12 @@ Window: all live auctions closing within 14 days (effectively all); filter by da
 
 ### Diagnostics
 
-- excerpt matches seen: 599
-- objects parsed: 599
+- excerpt matches seen: 609
+- objects parsed: 609
 - missing timestamp: 0
 - ending outside window: 0
-- checked within window: 599
+- checked within window: 609
 - skipped no year or make: 42
 - detail fetch failures: 0
-- bid found: 557
-- title place found: 524
+- bid found: 567
+- title place found: 534
